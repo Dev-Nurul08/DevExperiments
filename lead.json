@@ -1,0 +1,96 @@
+{
+  "id": 522120,
+  "overture_id": "ffd7aa5d-a2ac-4f99-a0ff-28f257e410b7",
+  "hot_rank": 82,
+  "tier": 1,
+  "hot_score": 91,
+  "signal": "domain_not_resolving",
+  "reasons": "own domain lapsed (no DNS), top category for a website, map confidence 100%, email",
+  "name": "Hotel Classique",
+  "category": "hotel",
+  "address": "Dr Rajendra Prasad Rd",
+  "city": "Rajkot",
+  "state": "Gujarat",
+  "pincode": "360001",
+  "lat": 22.296627,
+  "lon": 70.798615,
+  "map_link": "https://www.google.com/maps/search/?api=1&query=22.296627,70.798615",
+  "mobile": "+919879300024",
+  "other_phones": [],
+  "whatsapp": [],
+  "emails": [
+    "info@hotelclassique.in"
+  ],
+  "socials": {
+    "facebook": "https://www.facebook.com/403959982971124"
+  },
+  "website": {
+    "listed": "http://www.hotelclassique.in/contacts.html",
+    "checked": "http://www.hotelclassique.in/contacts.html",
+    "status": "dead",
+    "note": "Domain has no DNS record",
+    "reason": "domain_not_resolving"
+  },
+  "map_confidence": 0.999,
+  "rating": null,
+  "review_count": null,
+  "hours": null,
+  "not_available": "Overture Maps has no ratings, reviews or opening hours; a Google Places API key would add them.",
+  "source": "Overture Maps Places 2026-10-21.0 + SiteBlitz website visits",
+  "facebook_status": "picture",
+  "site_check": "skipped",
+  "archive_snapshot": {
+    "url": "https://web.archive.org/web/20250122204139/http://www.hotelclassique.in/contacts.html",
+    "date": "2025-01-22"
+  },
+  "description": {
+    "text": "Contact and Location Detais about Hotel Classique, Best Deluxe Hotel in Rajkot",
+    "source": "https://web.archive.org/web/20250122204139/http://www.hotelclassique.in/contacts.html",
+    "from": "archived site"
+  },
+  "site_title": "Contact Us :: Hotel Classique :: Deluxe Hotels in Rajkot",
+  "headings": {
+    "items": [
+      "Contact Hotel Classique"
+    ],
+    "source": "https://web.archive.org/web/20250122204139/http://www.hotelclassique.in/contacts.html"
+  },
+  "archive_check": "snapshot",
+  "photos": [
+    {
+      "file": "01_facebook_profile.jpg",
+      "kind": "facebook_profile",
+      "source": "facebook page 403959982971124",
+      "url": "https://scontent.fstv5-1.fna.fbcdn.net/v/t39.30808-1/894691639_1442201607980007_5759155671657256363_n.avif?stp=c35.0.367.367a_dst-jpg_s367x367_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=08baa4&_nc_ohc=Vd07uMFGphYQ7kNvwHd8e3V&_nc_oc=AdokE8ibfThfU5c3NW85rdzNeWD2QB4SxipjClbaMfbfOYh6r8u0tbfNWvBbirHsCQlURGvgtDQ87c0jA7b6X-z5&_nc_zt=24&_nc_ht=scontent.fstv5-1.fna&edm=AOf6bZoEAAAA&_nc_gid=MayViGBqcmuG4zmmDzTejw&oh=00_AQU6HsxZ8PDfNlvUuY41NahyovR6zBehZT-4LEfmV0bXaQ&oe=6B1837CA",
+      "bytes": 14218,
+      "width": 367,
+      "height": 367
+    },
+    {
+      "file": "02_logo.png",
+      "kind": "logo",
+      "source": "https://web.archive.org/web/20250122204139/http://www.hotelclassique.in/contacts.html",
+      "url": "https://web.archive.org/web/20250122204139im_/http://www.hotelclassique.in/images/1317637809.png",
+      "bytes": 7101,
+      "width": 300,
+      "height": 130
+    }
+  ],
+  "logo": "01_facebook_profile.jpg",
+  "finished": true,
+  "fetched_at": "2026-12-04T08:13:45+00:00",
+  "details": {
+    "about": "Hotel Classique rated 'excellent' by 5 travellers.",
+    "phone_numbers": [
+      "+91 281 245 0392",
+      "+91 98793 00024",
+      "+91 281 245 0398"
+    ],
+    "address": "Sudarshan Commercial Complex, Limda Chowk, Dr Rajendra Prasad Marg, Panchnath Plot, Sadar, Rajkot, Gujarat - 360001, India",
+    "dropped": [],
+    "source": "https://web.archive.org/web/20250122204139/http://www.hotelclassique.in/contacts.html",
+    "page_file": "old_site.html",
+    "extracted_by": "ScrapeGraphAI + local Qwen; every value checked against the page text",
+    "checked_at": "2026-12-08T07:32:05+00:00"
+  }
+}
