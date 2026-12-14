@@ -1,11 +1,13 @@
 import { type FormEvent, useEffect, useRef, useState } from "react";
 import { lookupInquiryStatus, submitInquiry } from "../api/hospitalApi";
 import type {
+  HospitalCatalog,
   HospitalProfile,
   InquiryFormValues,
   InquiryLookupResult,
   InquiryReceipt
 } from "../types/hospital";
+import { ArrowUpRightIcon } from "./Icons";
 import {
   MorphCopyIcon,
   OriginAnchor,
@@ -17,8 +19,11 @@ import {
 
 interface ContactSectionProps {
   hospital: HospitalProfile;
+  catalog: HospitalCatalog;
   selectedSubject: string;
   selectedVisitType: string;
+  selectedDepartment?: string;
+  selectedDoctorName?: string;
   selectedMessageNote: string;
   selectionCounter: number;
   copiedKey: string | null;
@@ -32,6 +37,8 @@ const EMPTY_FORM: InquiryFormValues = {
   phone: "",
   subject: "",
   visitType: "OPD Consultation",
+  department: "",
+  doctorName: "",
   preferredDate: "",
   message: ""
 };
@@ -44,8 +51,11 @@ const LABOR_STEPS = [
 
 export function ContactSection({
   hospital,
+  catalog,
   selectedSubject,
   selectedVisitType,
+  selectedDepartment = "",
+  selectedDoctorName = "",
   selectedMessageNote,
   selectionCounter,
   copiedKey,
@@ -69,16 +79,18 @@ export function ContactSection({
   const nameInputRef = useRef<HTMLInputElement | null>(null);
   const todayIso = new Date().toISOString().split("T")[0];
 
-  // Prevent Change Blindness when user clicks a Care Pathway or Hero CTA
+  // Prevent Change Blindness when user clicks a Doctor Card, Speciality, or Care Pathway
   useEffect(() => {
-    if (selectionCounter === 0 || !selectedSubject) return;
+    if (selectionCounter === 0 && !selectedSubject && !selectedDepartment && !selectedDoctorName) return;
     setStudioTab("compose");
     setReceipt(null);
     setFormError("");
     setForm((prev) => ({
       ...prev,
-      subject: selectedSubject,
+      subject: selectedSubject || prev.subject,
       visitType: selectedVisitType || prev.visitType,
+      department: selectedDepartment ?? prev.department,
+      doctorName: selectedDoctorName ?? prev.doctorName,
       message: selectedMessageNote || prev.message
     }));
     setHighlighted(true);
@@ -93,7 +105,14 @@ export function ContactSection({
       window.clearTimeout(highlightTimer);
       window.clearTimeout(focusTimer);
     };
-  }, [selectedSubject, selectedVisitType, selectedMessageNote, selectionCounter]);
+  }, [
+    selectedSubject,
+    selectedVisitType,
+    selectedDepartment,
+    selectedDoctorName,
+    selectedMessageNote,
+    selectionCounter
+  ]);
 
   function updateField<K extends keyof InquiryFormValues>(field: K, value: InquiryFormValues[K]) {
     setForm((prev) => ({ ...prev, [field]: value }));
@@ -109,6 +128,8 @@ export function ContactSection({
       phone: form.phone.trim(),
       subject: form.subject.trim(),
       visitType: form.visitType.trim() || "OPD Consultation",
+      department: (form.department || "").trim(),
+      doctorName: (form.doctorName || "").trim(),
       preferredDate: form.preferredDate.trim(),
       message: form.message.trim()
     };
@@ -190,34 +211,55 @@ export function ContactSection({
 
   const channels = [
     {
-      key: "mobile",
-      label: "Mobile & Reception Desk",
-      display: hospital.contact.mobile,
-      href: hospital.contact.mobileHref,
+      key: "emergency",
+      label: "24×7 Emergency & Ambulance Desk",
+      display: catalog.contacts.phones.emergency,
+      href: catalog.contacts.phones.emergencyTel,
       copyValue: "+919324730004"
     },
     {
-      key: "email",
-      label: "Email Address",
-      display: hospital.contact.email,
-      href: hospital.contact.emailHref,
-      copyValue: hospital.contact.email
+      key: "appointment",
+      label: "Appointments Helpline",
+      display: catalog.contacts.phones.appointment,
+      href: catalog.contacts.phones.appointmentTel,
+      copyValue: "+918591995446"
+    },
+    {
+      key: "landline",
+      label: "Hospital Reception Landlines",
+      display: catalog.contacts.phones.landline,
+      href: catalog.contacts.phones.landlineTel,
+      copyValue: "02235130080"
+    },
+    {
+      key: "info-email",
+      label: "Primary Hospital Desk Email",
+      display: catalog.contacts.emails.primary,
+      href: `mailto:${catalog.contacts.emails.primary}`,
+      copyValue: catalog.contacts.emails.primary
+    },
+    {
+      key: "sec-email",
+      label: "Direct Clinical Correspondence",
+      display: catalog.contacts.emails.secondary,
+      href: `mailto:${catalog.contacts.emails.secondary}`,
+      copyValue: catalog.contacts.emails.secondary
     },
     {
       key: "address-short",
       label: "Chembur West Campus",
-      display: hospital.address.short,
-      href: "#location",
-      copyValue: hospital.address.full
-    },
-    {
-      key: "facebook",
-      label: "Official Facebook Page",
-      display: "Rane Hospital Page",
-      href: hospital.socials.facebook,
-      copyValue: hospital.socials.facebook
+      display: catalog.contacts.address.formatted,
+      href: catalog.contacts.maps.directionsUrl,
+      copyValue: catalog.contacts.address.formatted
     }
   ];
+
+  const selectedSpec = form.department
+    ? catalog.specialities.find((s) => s.name === form.department)
+    : undefined;
+  const matchingDoctors = selectedSpec
+    ? catalog.doctors.filter((d) => selectedSpec.doctorIds.includes(d.id))
+    : catalog.doctors;
 
   return (
     <section id="contact" className="bg-paper border-b border-sage-border">
@@ -240,18 +282,16 @@ export function ContactSection({
 
             <div className="bg-sage-wash border border-sage-border divide-y divide-sage-border">
               {channels.map((ch) => (
-                <div key={ch.key} className="p-4 sm:p-5 flex items-center justify-between gap-3">
+                <div key={ch.key} className="p-4 flex items-center justify-between gap-3">
                   <div className="min-w-0">
-                    <p className="font-mono text-[11px] uppercase tracking-wider text-slateink">
+                    <p className="font-mono text-[10px] uppercase tracking-wider text-slateink">
                       {ch.label}
                     </p>
                     <a
                       href={ch.href}
                       target={ch.href.startsWith("http") ? "_blank" : undefined}
                       rel={ch.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                      className={`mt-1 block text-base font-semibold text-ink hover:text-botanical ${
-                        ch.key === "email" ? "break-all" : "break-words"
-                      }`}
+                      className="mt-1 block text-sm sm:text-base font-semibold text-ink hover:text-botanical break-words"
                     >
                       {ch.display}
                     </a>
@@ -267,6 +307,36 @@ export function ContactSection({
                   </OriginButton>
                 </div>
               ))}
+            </div>
+
+            <div className="bg-pine text-paper border border-pine p-5 space-y-3">
+              <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-sprout">
+                Online Appointment Portal
+              </p>
+              <p className="text-xs text-sage-mist leading-relaxed">
+                Prefer instant digital registration? Connect via Driefcase Appointment Portal or
+                message reception on WhatsApp.
+              </p>
+              <div className="flex flex-wrap gap-2.5 pt-1">
+                <a
+                  href={catalog.contacts.portals.driefcaseUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 bg-sprout text-pine font-semibold text-xs px-4 py-2.5 min-h-[40px] hover:bg-paper transition-colors"
+                >
+                  <span>Driefcase Portal</span>
+                  <ArrowUpRightIcon className="w-3.5 h-3.5" />
+                </a>
+                <a
+                  href={catalog.contacts.phones.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 border border-sprout/60 text-paper font-semibold text-xs px-4 py-2.5 min-h-[40px] hover:border-sprout transition-colors"
+                >
+                  <span>WhatsApp Desk</span>
+                  <ArrowUpRightIcon className="w-3.5 h-3.5" />
+                </a>
+              </div>
             </div>
           </div>
 
@@ -456,6 +526,8 @@ export function ContactSection({
                           Subject &amp; Notes
                         </dt>
                         <dd className="mt-1 text-ink font-medium break-words">
+                          {receipt.inquiry.department ? `[${receipt.inquiry.department}] ` : ""}
+                          {receipt.inquiry.doctorName ? `${receipt.inquiry.doctorName} · ` : ""}
                           {receipt.inquiry.subject} &mdash; {receipt.inquiry.message}
                         </dd>
                       </div>
@@ -584,6 +656,59 @@ export function ContactSection({
                         onChange={(e) => updateField("preferredDate", e.target.value)}
                         className="form-input w-full bg-paper border border-sage-border px-4 py-3 text-sm text-ink focus:outline-none focus:border-cobalt min-h-[46px]"
                       />
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div className="min-w-0">
+                      <label
+                        htmlFor="patient-department"
+                        className="block text-xs font-semibold uppercase tracking-wider text-slateink mb-2"
+                      >
+                        Clinical Department
+                      </label>
+                      <select
+                        id="patient-department"
+                        name="department"
+                        value={form.department || ""}
+                        onChange={(e) => {
+                          updateField("department", e.target.value);
+                          if (form.doctorName) updateField("doctorName", "");
+                        }}
+                        className="form-input w-full bg-paper border border-sage-border px-4 py-3 text-sm text-ink focus:outline-none focus:border-cobalt min-h-[46px]"
+                      >
+                        <option value="">Any Speciality / General Desk</option>
+                        {catalog.specialities.map((s) => (
+                          <option key={s.slug} value={s.name}>
+                            {s.name}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+
+                    <div className="min-w-0">
+                      <label
+                        htmlFor="patient-doctor"
+                        className="block text-xs font-semibold uppercase tracking-wider text-slateink mb-2"
+                      >
+                        Preferred Specialist Doctor
+                      </label>
+                      <select
+                        id="patient-doctor"
+                        name="doctorName"
+                        value={form.doctorName || ""}
+                        onChange={(e) => updateField("doctorName", e.target.value)}
+                        className="form-input w-full bg-paper border border-sage-border px-4 py-3 text-sm text-ink focus:outline-none focus:border-cobalt min-h-[46px]"
+                      >
+                        <option value="">First Available Specialist</option>
+                        {(matchingDoctors.length > 0 ? matchingDoctors : catalog.doctors).map(
+                          (doc) => (
+                            <option key={doc.id} value={doc.name}>
+                              {doc.name} ({doc.department})
+                            </option>
+                          )
+                        )}
+                      </select>
                     </div>
                   </div>
 

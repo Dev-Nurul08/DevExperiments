@@ -4,7 +4,13 @@
   "outputDirectory": "frontend/dist",
   "functions": {
     "api/[...slug].mjs": {
-      "includeFiles": "lead.json"
+      "includeFiles": "{lead.json,backend/data/hospital_catalog.json}"
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
 }

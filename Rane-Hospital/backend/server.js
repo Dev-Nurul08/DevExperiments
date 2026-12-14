@@ -11,6 +11,7 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, "..");
 
 const DEFAULT_LEAD_PATH = path.join(ROOT_DIR, "lead.json");
+const DEFAULT_CATALOG_PATH = path.join(__dirname, "data", "hospital_catalog.json");
 const DEFAULT_INQUIRIES_PATH = path.join(__dirname, "data", "inquiries.json");
 const DEFAULT_DIST_DIR = path.join(ROOT_DIR, "frontend", "dist");
 
@@ -53,17 +54,32 @@ export function buildHospitalProfile(lead) {
       googleSearch:
         lead?.map_link || `https://www.google.com/maps/search/?api=1&query=${lat},${lon}`,
       osmEmbed: `https://www.openstreetmap.org/export/embed.html?bbox=${(lon - 0.0045).toFixed(4)}%2C${(lat - 0.0035).toFixed(4)}%2C${(lon + 0.0045).toFixed(4)}%2C${(lat + 0.0035).toFixed(4)}&layer=mapnik&marker=${lat}%2C${lon}`,
-      googleEmbed: `https://maps.google.com/maps?q=Rane+Hospital+Multispeciality,+Chembur,+Mumbai&ll=${lat},${lon}&z=16&output=embed`
+      googleEmbed: "https://maps.google.com/maps?q=Rane%20Hospital%20%26%20Mumbai%20Heart%20Clinic&t=m&z=13&output=embed&iwloc=near"
     },
     contact: {
       mobile: mobileFormatted,
       mobileHref: `tel:${rawMobile}`,
+      appointmentPhone: "+91 85919 95446",
+      appointmentHref: "tel:+918591995446",
+      landline: "022-35130080 / 81 / 82 / 83",
+      landlineHref: "tel:02235130080",
+      whatsappHref: "https://api.whatsapp.com/send?phone=918591995446",
       email,
       emailHref: `mailto:${email}`,
-      responsePromise: "Direct Patient Desk · Mumbai"
+      infoEmail: "info@ranehospital.com",
+      infoEmailHref: "mailto:info@ranehospital.com",
+      responsePromise: "24×7 Emergency & Direct Reception · Mumbai"
     },
     socials: {
-      facebook: lead?.socials?.facebook || "https://www.facebook.com/103609368851205"
+      facebook: "https://www.facebook.com/people/Rane-Hospital-Multispeciality/100076122800279/?mibextid=ZbWKwL",
+      facebookPage: lead?.socials?.facebook || "https://www.facebook.com/103609368851205",
+      linkedin: "https://www.linkedin.com/company/rane-multi-speciality-hospital",
+      instagram: "https://www.instagram.com/ranehospitalpvtltd/",
+      youtube: "https://www.youtube.com/@kardiac2474"
+    },
+    portals: {
+      driefcaseUrl: "https://appointments.driefcase.com/1c102",
+      officialWebsite: "https://ranehospital.com/"
     },
     assets: {
       logo: "/01_facebook_profile.jpg"
@@ -209,6 +225,8 @@ export function validateInquiryPayload(rawBody) {
   const phone = String(body.phone || "").trim();
   const subject = String(body.subject || "").trim();
   const visitType = String(body.visitType || "General Inquiry").trim();
+  const department = String(body.department || "").trim().slice(0, 120);
+  const doctorName = String(body.doctorName || "").trim().slice(0, 120);
   const preferredDate = String(body.preferredDate || "").trim();
   const message = String(body.message || "").trim();
 
@@ -232,7 +250,7 @@ export function validateInquiryPayload(rawBody) {
   }
 
   return {
-    data: { name, email, phone, subject, visitType, preferredDate, message }
+    data: { name, email, phone, subject, visitType, department, doctorName, preferredDate, message }
   };
 }
 
@@ -259,6 +277,7 @@ async function writeInquiriesAtomic(filePath, records) {
  */
 export function createApp(options = {}) {
   const leadPath = options.leadPath || DEFAULT_LEAD_PATH;
+  const catalogPath = options.catalogPath || DEFAULT_CATALOG_PATH;
   const inquiriesPath = options.inquiriesPath || DEFAULT_INQUIRIES_PATH;
   const distDir = options.distDir || DEFAULT_DIST_DIR;
 
@@ -287,6 +306,15 @@ export function createApp(options = {}) {
     }
   });
 
+  app.get("/api/catalog", async (_req, res, next) => {
+    try {
+      const rawCatalog = await fsp.readFile(catalogPath, "utf8");
+      res.json(JSON.parse(rawCatalog));
+    } catch (err) {
+      next(err);
+    }
+  });
+
   app.post("/api/inquiries", async (req, res, next) => {
     const validation = validateInquiryPayload(req.body);
     if (validation.error) {
@@ -294,7 +322,17 @@ export function createApp(options = {}) {
       return;
     }
 
-    const { name, email, phone, subject, visitType, preferredDate, message } = validation.data;
+    const {
+      name,
+      email,
+      phone,
+      subject,
+      visitType,
+      department,
+      doctorName,
+      preferredDate,
+      message
+    } = validation.data;
     const now = new Date();
     const dateSlug = now.toISOString().slice(0, 10).replace(/-/g, "");
     const randomSuffix = crypto.randomInt(1000, 9999);
@@ -310,6 +348,8 @@ export function createApp(options = {}) {
       phone,
       subject,
       visitType,
+      department: department || null,
+      doctorName: doctorName || null,
       preferredDate: preferredDate || null,
       visitDateLabel,
       message
@@ -324,19 +364,22 @@ export function createApp(options = {}) {
       writeChain = writeTask.catch(() => {});
       await writeTask;
 
-      const summaryText = [
-        `Rane Hospital Multispeciality — Patient Inquiry (${reference})`,
+      const summaryLines = [
+        `Rane Hospital Pvt. Ltd. — Patient Inquiry (${reference})`,
         `Name: ${name}`,
         `Email: ${email}`,
         `Phone: ${phone}`,
         `Pathway: ${visitType}`,
+        department ? `Department: ${department}` : null,
+        doctorName ? `Preferred Doctor: ${doctorName}` : null,
         `Subject: ${subject}`,
         `Preferred Date: ${visitDateLabel}`,
         `Notes: ${message}`
-      ].join("\n");
+      ].filter(Boolean);
+      const summaryText = summaryLines.join("\n");
 
       const mailtoHref =
-        `mailto:sandiprane1@gmail.com?subject=${encodeURIComponent(`[${reference}] ${subject}`)}` +
+        `mailto:info@ranehospital.com,sandiprane1@gmail.com?subject=${encodeURIComponent(`[${reference}] ${subject}`)}` +
         `&body=${encodeURIComponent(summaryText)}`;
 
       res.status(201).json({
@@ -351,6 +394,8 @@ export function createApp(options = {}) {
           phone,
           subject,
           visitType,
+          department: department || undefined,
+          doctorName: doctorName || undefined,
           preferredDate: visitDateLabel,
           message
         }
@@ -377,6 +422,8 @@ export function createApp(options = {}) {
         status: match.status,
         subject: match.subject,
         visitType: match.visitType,
+        department: match.department || undefined,
+        doctorName: match.doctorName || undefined,
         preferredDate: match.visitDateLabel,
         createdAt: match.createdAt
       });

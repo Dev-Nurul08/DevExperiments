@@ -1,13 +1,13 @@
 import { useEffect, useState } from "react";
-import type { HospitalProfile } from "../types/hospital";
-import { ArrowRightIcon, MapPinIcon, PhoneIcon } from "./Icons";
-import { OriginAnchor } from "./MotionPrimitives";
+import { Link } from "react-router-dom";
+import type { HospitalCatalog } from "../types/hospital";
+import { CalendarIcon, MapPinIcon, PhoneIcon, StethoscopeIcon } from "./Icons";
 
 interface QuickActionDockProps {
-  hospital: HospitalProfile;
+  catalog: HospitalCatalog;
 }
 
-export function QuickActionDock({ hospital }: QuickActionDockProps) {
+export function QuickActionDock({ catalog }: QuickActionDockProps) {
   const [compact, setCompact] = useState(false);
 
   useEffect(() => {
@@ -30,35 +30,41 @@ export function QuickActionDock({ hospital }: QuickActionDockProps) {
     >
       {/* Morphs smoothly between full-bleed bar and compact elevated pill on scroll */}
       <div
-        className={`bg-paper border-t border-sage-border grid grid-cols-3 divide-x divide-sage-border transition-all duration-300 ${
+        className={`bg-paper border-t border-sage-border grid grid-cols-4 divide-x divide-sage-border transition-all duration-300 ${
           compact ? "border-2 border-botanical" : ""
         }`}
       >
-        <OriginAnchor
-          href={hospital.contact.mobileHref}
-          rippleColor="rgba(45, 102, 44, 0.25)"
-          className="py-3.5 px-2 text-xs font-semibold text-ink hover:bg-sage-wash min-h-[54px]"
+        <a
+          href={catalog.contacts.phones.emergencyTel}
+          className="flex flex-col items-center justify-center py-2 px-1 text-[11px] font-semibold text-crimson hover:bg-sage-wash min-h-[54px]"
         >
-          <PhoneIcon className="w-4 h-4 text-botanical shrink-0" />
-          <span>Call</span>
-        </OriginAnchor>
+          <PhoneIcon className="w-4 h-4 mb-0.5 shrink-0" />
+          <span>Emergency</span>
+        </a>
 
-        <OriginAnchor
-          href="#location"
-          rippleColor="rgba(18, 77, 165, 0.25)"
-          className="py-3.5 px-2 text-xs font-semibold text-ink hover:bg-sage-wash min-h-[54px]"
+        <Link
+          to="/doctors"
+          className="flex flex-col items-center justify-center py-2 px-1 text-[11px] font-semibold text-ink hover:bg-sage-wash min-h-[54px]"
         >
-          <MapPinIcon className="w-4 h-4 text-cobalt shrink-0" />
-          <span>Directions</span>
-        </OriginAnchor>
+          <StethoscopeIcon className="w-4 h-4 text-botanical mb-0.5 shrink-0" />
+          <span>Doctors</span>
+        </Link>
 
-        <OriginAnchor
-          href="#contact"
-          className="py-3.5 px-2 text-xs font-semibold bg-botanical text-paper hover:bg-pine min-h-[54px]"
+        <Link
+          to="/contact-us"
+          className="flex flex-col items-center justify-center py-2 px-1 text-[11px] font-semibold text-ink hover:bg-sage-wash min-h-[54px]"
         >
-          <span>Enquire</span>
-          <ArrowRightIcon className="w-3.5 h-3.5 shrink-0" />
-        </OriginAnchor>
+          <MapPinIcon className="w-4 h-4 text-cobalt mb-0.5 shrink-0" />
+          <span>Map</span>
+        </Link>
+
+        <Link
+          to="/make-appointment"
+          className="flex flex-col items-center justify-center py-2 px-1 text-[11px] font-semibold bg-botanical text-paper hover:bg-pine min-h-[54px]"
+        >
+          <CalendarIcon className="w-4 h-4 mb-0.5 shrink-0" />
+          <span>Book</span>
+        </Link>
       </div>
     </nav>
   );

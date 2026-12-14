@@ -61,6 +61,24 @@ describe("Rane Hospital Multispeciality Backend API", () => {
     assert.ok(body.error);
   });
 
+  test("GET /api/catalog returns complete Rane Hospital medical catalog with accurate doctor-speciality mappings", async () => {
+    const res = await fetch(`${baseUrl}/api/catalog`);
+    assert.equal(res.status, 200);
+    const cat = await res.json();
+    assert.equal(cat.doctors.length, 35);
+    assert.equal(cat.specialities.length, 19);
+    assert.equal(cat.videos.length, 30);
+    assert.equal(cat.blogs.length, 5);
+    const urology = cat.specialities.find((s) => s.slug === "urology");
+    assert.ok(urology);
+    assert.deepEqual(urology.doctorIds, ["dr-santosh-palkar", "dr-satyajit-patnaik"]);
+    const orthopedics = cat.specialities.find((s) => s.slug === "orthopedic");
+    assert.equal(orthopedics.doctorIds.length, 2);
+    assert.equal(cat.contacts.phones.emergency, "+91 93247 30004");
+    assert.equal(cat.contacts.phones.appointment, "+91 85919 95446");
+    assert.equal(cat.contacts.emails.primary, "info@ranehospital.com");
+  });
+
   test("POST /api/inquiries persists record and GET /api/inquiries/:reference returns non-PII status", async () => {
     const createRes = await fetch(`${baseUrl}/api/inquiries`, {
       method: "POST",
@@ -71,6 +89,8 @@ describe("Rane Hospital Multispeciality Backend API", () => {
         phone: "+91 98201 11223",
         subject: "OPD Consultation Appointment Request",
         visitType: "OPD Consultation",
+        department: "Cardiology",
+        doctorName: "Dr. Sandip Rane",
         preferredDate: "2026-12-20",
         message: "Requesting morning outpatient consultation slot."
       })
@@ -80,6 +100,8 @@ describe("Rane Hospital Multispeciality Backend API", () => {
     const created = await createRes.json();
     assert.match(created.reference, /^RH-\d{8}-\d{4}$/);
     assert.equal(created.status, "received");
+    assert.equal(created.inquiry.department, "Cardiology");
+    assert.equal(created.inquiry.doctorName, "Dr. Sandip Rane");
 
     const lookupRes = await fetch(`${baseUrl}/api/inquiries/${created.reference}`);
     assert.equal(lookupRes.status, 200);
@@ -87,6 +109,8 @@ describe("Rane Hospital Multispeciality Backend API", () => {
     assert.equal(lookedUp.reference, created.reference);
     assert.equal(lookedUp.status, "received");
     assert.equal(lookedUp.visitType, "OPD Consultation");
+    assert.equal(lookedUp.department, "Cardiology");
+    assert.equal(lookedUp.doctorName, "Dr. Sandip Rane");
     // Must not leak PII in public lookup
     assert.equal(lookedUp.email, undefined);
     assert.equal(lookedUp.phone, undefined);

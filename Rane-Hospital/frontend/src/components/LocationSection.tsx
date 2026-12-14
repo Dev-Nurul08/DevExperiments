@@ -96,7 +96,7 @@ export function LocationSection({ hospital, copiedKey, onCopy }: LocationSection
               <address className="not-italic text-sm sm:text-base text-ink leading-relaxed border-l-2 border-botanical pl-4 py-1">
                 <strong>{hospital.name}</strong>
                 <br />
-                Road No. 2, Pestom Sagar Colony,
+                37, Pestom Sagar Road Number 2,
                 <br />
                 Chembur West, Mumbai,
                 <br />

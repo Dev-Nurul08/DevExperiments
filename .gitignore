@@ -6,3 +6,4 @@ node_modules/
 frontend/dist/
 Rane-Hospital/frontend/dist/
 
+.vercel
