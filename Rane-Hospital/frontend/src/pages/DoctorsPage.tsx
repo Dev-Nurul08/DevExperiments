@@ -120,7 +120,7 @@ export function DoctorsPage({
                 </p>
               </div>
 
-              <div className="flex flex-wrap gap-1.5">
+              <div className="flex overflow-x-auto sm:flex-wrap gap-1.5 pb-1 sm:pb-0">
                 {departments.map((dept) => {
                   const active = selectedDept === dept;
                   return (
@@ -128,7 +128,7 @@ export function DoctorsPage({
                       key={dept}
                       type="button"
                       onClick={() => setSelectedDept(dept)}
-                      className={`px-3 py-1.5 text-xs font-medium border transition-colors squash-press ${
+                      className={`shrink-0 whitespace-nowrap px-3 py-1.5 text-xs font-medium border transition-colors squash-press ${
                         active
                           ? "bg-botanical text-paper border-botanical"
                           : "bg-paper text-ink border-sage-border hover:border-botanical"
@@ -160,7 +160,7 @@ export function DoctorsPage({
           ) : (
             <div
               ref={gridRef}
-              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+              className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-3 sm:gap-5"
             >
               {filteredDoctors.map((doc, idx) => (
                 <article
@@ -185,18 +185,18 @@ export function DoctorsPage({
                       )}
                     </div>
 
-                    <div className="p-4 space-y-2">
-                      <span className="font-mono text-[10px] uppercase tracking-wider text-botanical font-semibold block">
+                    <div className="p-3 sm:p-4 space-y-1.5">
+                      <span className="font-mono text-[9px] sm:text-[10px] uppercase tracking-wider text-botanical font-semibold block truncate">
                         {doc.department}
                       </span>
-                      <h2 className="font-serif text-lg font-semibold text-ink leading-snug">
+                      <h2 className="font-serif text-sm sm:text-lg font-semibold text-ink leading-tight">
                         {doc.name}
                       </h2>
-                      <p className="text-xs text-slateink leading-relaxed">{doc.qualification}</p>
+                      <p className="text-[11px] sm:text-xs text-slateink line-clamp-2">{doc.qualification}</p>
                     </div>
                   </div>
 
-                  <div className="px-4 pb-4 pt-2 border-t border-sage-border/70 grid grid-cols-2 gap-2">
+                  <div className="px-3 pb-3 sm:px-4 sm:pb-4 pt-2 border-t border-sage-border/70 grid grid-cols-2 gap-1.5 sm:gap-2">
                     <button
                       type="button"
                       onClick={() => setSelectedDoctor(doc)}

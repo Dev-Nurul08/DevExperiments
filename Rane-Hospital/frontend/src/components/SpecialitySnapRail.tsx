@@ -1,5 +1,4 @@
 import {
-  type CSSProperties,
   type PointerEvent as ReactPointerEvent,
   useCallback,
   useEffect,
@@ -10,7 +9,6 @@ import { Link } from "react-router-dom";
 import type { SpecialityItem } from "../types/hospital";
 import { ArrowRightIcon } from "./Icons";
 import { OriginButton, RollingNumber } from "./MotionPrimitives";
-import { useInView } from "../hooks/useInView";
 
 interface SpecialitySnapRailProps {
   specialities: SpecialityItem[];
@@ -21,8 +19,6 @@ export function SpecialitySnapRail({ specialities }: SpecialitySnapRailProps) {
   const [activeIndex, setActiveIndex] = useState(0);
   const [rubberX, setRubberX] = useState(0);
   const [isDragging, setIsDragging] = useState(false);
-
-  const { ref: sectionRef, inView } = useInView(0.1);
 
   const physicsRef = useRef({
     dragging: false,
@@ -84,7 +80,7 @@ export function SpecialitySnapRail({ specialities }: SpecialitySnapRailProps) {
     const rail = railRef.current;
     if (!rail) return;
     const firstCard = rail.querySelector<HTMLElement>("[data-snap-card]");
-    const step = firstCard ? firstCard.offsetWidth + 20 : 320;
+    const step = firstCard ? firstCard.offsetWidth + 16 : 280;
     const idx = Math.max(0, Math.min(specialities.length - 1, Math.round(rail.scrollLeft / step)));
     setActiveIndex(idx);
   }, [specialities.length]);
@@ -211,7 +207,7 @@ export function SpecialitySnapRail({ specialities }: SpecialitySnapRailProps) {
         } else {
           p.flingRaf = 0;
           const firstCard = railRef.current.querySelector<HTMLElement>("[data-snap-card]");
-          const step = firstCard ? firstCard.offsetWidth + 20 : 320;
+          const step = firstCard ? firstCard.offsetWidth + 16 : 280;
           snapToCard(Math.round(railRef.current.scrollLeft / step));
         }
       };
@@ -219,7 +215,7 @@ export function SpecialitySnapRail({ specialities }: SpecialitySnapRailProps) {
       p.flingRaf = requestAnimationFrame(coast);
     } else {
       const firstCard = rail.querySelector<HTMLElement>("[data-snap-card]");
-      const step = firstCard ? firstCard.offsetWidth + 20 : 320;
+      const step = firstCard ? firstCard.offsetWidth + 16 : 280;
       snapToCard(Math.round(rail.scrollLeft / step));
     }
   };
@@ -228,25 +224,18 @@ export function SpecialitySnapRail({ specialities }: SpecialitySnapRailProps) {
 
   return (
     <section className="bg-sage-wash border-b border-sage-border overflow-hidden">
-      <div ref={sectionRef} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 border-b border-sage-border">
-          <div className="space-y-2">
-            <div className="inline-flex items-center gap-3">
-              <span className="h-[2px] w-8 bg-botanical shrink-0" aria-hidden="true" />
-              <span className="font-mono text-xs uppercase tracking-[0.2em] text-botanical font-semibold">
-                19 Clinical Specialities
-              </span>
-            </div>
-            <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-ink">
-              Expert Healthcare Services
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-9 sm:py-14">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-5 border-b border-sage-border">
+          <div>
+            <span className="font-mono text-[10px] sm:text-xs uppercase tracking-[0.2em] text-botanical font-semibold">
+              19 Clinical Specialities
+            </span>
+            <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-ink mt-1">
+              Departments &amp; Medical Services
             </h2>
-            <p className="text-sm text-slateink max-w-2xl">
-              Drag horizontally or use arrows across all 19 specialized medical and surgical
-              departments at Rane Hospital, Chembur.
-            </p>
           </div>
 
-          <div className="flex items-center gap-2 shrink-0 flex-wrap">
+          <div className="flex items-center gap-2 shrink-0">
             <span className="font-mono text-xs text-slateink mr-1">
               <RollingNumber value={String(activeIndex + 1).padStart(2, "0")} triggerOnView={false} />{" "}
               / {specialities.length}
@@ -258,7 +247,7 @@ export function SpecialitySnapRail({ specialities }: SpecialitySnapRailProps) {
               onClick={() => snapToCard(activeIndex - 1)}
               disabled={activeIndex === 0}
               aria-label="Previous speciality"
-              className="!w-10 h-10 bg-paper border border-sage-border hover:border-botanical text-ink disabled:opacity-40 text-sm font-semibold"
+              className="!w-9 h-9 bg-paper border border-sage-border hover:border-botanical text-ink disabled:opacity-40 text-sm font-semibold"
             >
               &larr;
             </OriginButton>
@@ -268,22 +257,21 @@ export function SpecialitySnapRail({ specialities }: SpecialitySnapRailProps) {
               onClick={() => snapToCard(activeIndex + 1)}
               disabled={activeIndex >= specialities.length - 1}
               aria-label="Next speciality"
-              className="!w-10 h-10 bg-paper border border-sage-border hover:border-botanical text-ink disabled:opacity-40 text-sm font-semibold"
+              className="!w-9 h-9 bg-paper border border-sage-border hover:border-botanical text-ink disabled:opacity-40 text-sm font-semibold"
             >
               &rarr;
             </OriginButton>
 
             <Link
               to="/specialities"
-              className="ml-2 inline-flex items-center gap-1.5 bg-botanical hover:bg-pine text-paper text-xs font-semibold px-4 py-2.5 min-h-[40px] transition-colors squash-press"
+              className="ml-1 inline-flex items-center gap-1.5 bg-botanical hover:bg-pine text-paper text-xs font-semibold px-3.5 py-2 min-h-[38px] transition-colors squash-press"
             >
-              <span>All 19 Departments</span>
+              <span>View All 19</span>
               <ArrowRightIcon className="w-3.5 h-3.5" />
             </Link>
           </div>
         </div>
 
-        {/* Scroll Snap + Fling Physics + Rubber Banding Horizontal Rail */}
         <div
           ref={railRef}
           onScroll={updateActiveCardFromScroll}
@@ -295,21 +283,18 @@ export function SpecialitySnapRail({ specialities }: SpecialitySnapRailProps) {
             transform: `translate3d(${rubberX}px, 0, 0)`,
             transition: isDragging ? "none" : "transform 160ms ease-out"
           }}
-          className={`snap-rail mt-8 flex gap-5 overflow-x-auto pb-4 select-none ${
+          className={`snap-rail mt-6 flex gap-4 overflow-x-auto pb-3 select-none ${
             isDragging ? "cursor-grabbing" : "cursor-grab"
           }`}
         >
-          {specialities.map((spec, idx) => (
+          {specialities.map((spec) => (
             <article
               key={spec.slug}
               data-snap-card
-              className={`snap-card stagger-item shrink-0 w-[290px] sm:w-[320px] bg-paper border border-sage-border border-t-4 border-t-botanical flex flex-col justify-between editorial-frame overflow-hidden ${
-                inView ? "is-visible" : ""
-              }`}
-              style={{ "--stagger-idx": Math.min(idx, 6) } as CSSProperties}
+              className="snap-card shrink-0 w-[258px] sm:w-[300px] bg-paper border border-sage-border border-t-4 border-t-botanical flex flex-col justify-between editorial-frame overflow-hidden"
             >
               <div>
-                <div className="aspect-[16/10] bg-sage-wash border-b border-sage-border overflow-hidden">
+                <div className="aspect-[16/9] bg-sage-wash border-b border-sage-border overflow-hidden">
                   <img
                     src={spec.image}
                     alt={spec.name}
@@ -317,30 +302,25 @@ export function SpecialitySnapRail({ specialities }: SpecialitySnapRailProps) {
                     className="w-full h-full object-cover"
                   />
                 </div>
-                <div className="p-5">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-mono text-[10px] uppercase tracking-wider text-botanical font-semibold">
-                      Dept {String(idx + 1).padStart(2, "0")}
-                    </span>
-                    <span className="font-mono text-[10px] text-slateink">
-                      {spec.doctorIds.length} {spec.doctorIds.length === 1 ? "Doctor" : "Doctors"}
-                    </span>
-                  </div>
-                  <h3 className="font-serif text-xl font-semibold text-ink mt-1.5 leading-snug">
+                <div className="p-4">
+                  <span className="font-mono text-[10px] text-slateink">
+                    {spec.doctorIds.length} {spec.doctorIds.length === 1 ? "Doctor" : "Doctors"}
+                  </span>
+                  <h3 className="font-serif text-lg font-semibold text-ink mt-0.5 leading-snug">
                     {spec.name}
                   </h3>
-                  <p className="text-xs text-slateink leading-relaxed mt-2 line-clamp-3">
+                  <p className="text-xs text-slateink leading-relaxed mt-1.5 line-clamp-2">
                     {spec.summary}
                   </p>
                 </div>
               </div>
 
-              <div className="px-5 pb-5 pt-2 border-t border-sage-border/70">
+              <div className="px-4 pb-4 pt-2 border-t border-sage-border/70">
                 <Link
                   to={`/specialities/${spec.slug}`}
-                  className="anticipate-arrow inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-botanical hover:text-pine py-1.5"
+                  className="anticipate-arrow inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-botanical hover:text-pine"
                 >
-                  <span>View Department</span>
+                  <span>Department Details</span>
                   <ArrowRightIcon className="w-3.5 h-3.5 arrow-glyph" />
                 </Link>
               </div>

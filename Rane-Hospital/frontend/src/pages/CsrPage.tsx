@@ -110,13 +110,13 @@ export function CsrPage({ catalog }: CsrPageProps) {
               </h2>
             </div>
 
-            <div className="flex flex-wrap gap-2">
+            <div className="flex overflow-x-auto sm:flex-wrap gap-2 pb-1 sm:pb-0">
               {catalog.csrGalleries.map((grp) => (
                 <button
                   key={grp.id}
                   type="button"
                   onClick={() => setSelectedGalleryId(grp.id)}
-                  className={`px-4 py-2 text-xs font-semibold border transition-colors squash-press ${
+                  className={`shrink-0 whitespace-nowrap px-4 py-2 text-xs font-semibold border transition-colors squash-press ${
                     grp.id === activeGroup.id
                       ? "bg-botanical text-paper border-botanical"
                       : "bg-paper text-ink border-sage-border hover:border-botanical"

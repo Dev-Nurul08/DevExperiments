@@ -45,14 +45,14 @@ export function GalleryPage({ catalog }: GalleryPageProps) {
 
       <section className="bg-paper border-b border-sage-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-8">
-          <div className="flex flex-wrap items-center justify-between gap-4 bg-sage-wash border border-sage-border p-4">
-            <div className="flex flex-wrap gap-2">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-sage-wash border border-sage-border p-3.5 sm:p-4">
+            <div className="flex overflow-x-auto sm:flex-wrap gap-2 pb-1 sm:pb-0">
               {categories.map((cat) => (
                 <button
                   key={cat}
                   type="button"
                   onClick={() => setFilter(cat)}
-                  className={`px-4 py-2 text-xs font-semibold border transition-colors squash-press ${
+                  className={`shrink-0 whitespace-nowrap px-4 py-2 text-xs font-semibold border transition-colors squash-press ${
                     filter === cat
                       ? "bg-botanical text-paper border-botanical"
                       : "bg-paper text-ink border-sage-border hover:border-botanical"

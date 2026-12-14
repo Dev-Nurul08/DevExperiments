@@ -1,57 +1,31 @@
 import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import type { HospitalCatalog, HospitalProfile } from "../types/hospital";
-import { ChevronDownIcon, PhoneIcon } from "./Icons";
-import { MorphMenuIcon, RollingNumber, useDirectionalOrigin } from "./MotionPrimitives";
+import { ChevronDownIcon } from "./Icons";
+import { MorphMenuIcon, useDirectionalOrigin } from "./MotionPrimitives";
 
 interface NavbarProps {
   hospital: HospitalProfile;
   catalog: HospitalCatalog;
 }
 
-const ABOUT_LINKS = [
-  { to: "/about-us", label: "About Rane Hospital" },
-  { to: "/doctors", label: "Our Doctors (35 Specialists)" },
+const EXPLORE_LINKS = [
+  { to: "/about-us", label: "About Us (Since 1987)" },
   { to: "/core-team", label: "Core Leadership Team" },
-  { to: "/research", label: "Clinical Research & Ethics" },
-  { to: "/csr-activities", label: "CSR Initiatives" }
-];
-
-const MEDIA_LINKS = [
-  { to: "/gallery", label: "Photo Gallery & Recognition" },
-  { to: "/videos", label: "Videos & Patient Shorts (30)" },
+  { to: "/research", label: "Research & Ethics" },
+  { to: "/csr-activities", label: "CSR Initiatives" },
+  { to: "/gallery", label: "Photo Gallery & Awards" },
+  { to: "/videos", label: "Videos & Shorts" },
   { to: "/testimonials", label: "Patient Testimonials" },
-  { to: "/blog", label: "Health Blog (5 Articles)" }
+  { to: "/blog", label: "Health Blog" }
 ];
 
-const FEATURED_SPECIALITIES = [
-  { slug: "cardiology", label: "Cardiology & Cardiac Surgery" },
-  { slug: "cardiac-rehab", label: "Cardiac Rehab" },
-  { slug: "nephrology", label: "Nephrology" },
-  { slug: "gastroenterology-digestive-care", label: "Gastroenterology (Digestive)" },
-  { slug: "neurology-brain-nervous-system-care", label: "Neurology & Brain Care" },
-  { slug: "endocrinology", label: "Endocrinology" },
-  { slug: "pulmonology", label: "Pulmonology" },
-  { slug: "general-medicine", label: "General Medicine" },
-  { slug: "diabetology", label: "Diabetology" },
-  { slug: "dermatology", label: "Dermatology" },
-  { slug: "orthopedic", label: "Orthopedic" },
-  { slug: "general-surgery", label: "General Surgery" },
-  { slug: "urology", label: "Urology" },
-  { slug: "ophthalmology", label: "Ophthalmology" },
-  { slug: "ent-ear-nose-throat-care", label: "ENT (Ear, Nose & Throat)" },
-  { slug: "plastic-surgery-reconstructive-cosmetic-care", label: "Plastic & Cosmetic Surgery" },
-  { slug: "hematology", label: "Hematology" },
-  { slug: "radiology", label: "Radiology" },
-  { slug: "psychology", label: "Psychology" }
-];
-
-type DropdownKey = "about" | "specialities" | "media" | null;
+type DropdownKey = "about" | "specialities" | null;
 
 export function Navbar({ hospital, catalog }: NavbarProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<DropdownKey>(null);
-  const [mobileAccordion, setMobileAccordion] = useState<DropdownKey>(null);
+  const [mobileMoreOpen, setMobileMoreOpen] = useState(false);
   const originProps = useDirectionalOrigin();
   const location = useLocation();
   const navRef = useRef<HTMLDivElement | null>(null);
@@ -81,41 +55,35 @@ export function Navbar({ hospital, catalog }: NavbarProps) {
     };
   }, []);
 
-  const aboutActive = ["/about-us", "/doctors", "/core-team", "/research", "/csr-activities"].some(
-    (p) => location.pathname.startsWith(p)
-  );
+  const exploreActive = EXPLORE_LINKS.some((item) => location.pathname.startsWith(item.to));
   const specActive = location.pathname.startsWith("/specialities");
-  const mediaActive = ["/gallery", "/videos", "/testimonials", "/blog"].some((p) =>
-    location.pathname.startsWith(p)
-  );
 
   return (
     <header ref={navRef} className="sticky top-0 z-40 bg-paper border-b border-sage-border">
       <nav
         aria-label="Primary navigation"
-        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[72px] sm:h-20 flex items-center justify-between gap-4"
+        className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-[72px] flex items-center justify-between gap-3"
       >
-        <Link to="/" className="flex items-center gap-3 min-w-0 group">
+        <Link to="/" className="flex items-center gap-2.5 min-w-0">
           <img
             src={hospital.assets.logo}
-            alt="Rane Hospital Pvt. Ltd. crest logo"
-            width={48}
-            height={48}
-            className="h-11 sm:h-12 w-11 sm:w-12 object-contain logo-blend shrink-0"
+            alt="Rane Hospital crest"
+            width={40}
+            height={40}
+            className="h-9 sm:h-11 w-9 sm:w-11 object-contain logo-blend shrink-0"
           />
           <div className="min-w-0">
-            <span className="font-serif text-lg sm:text-xl font-semibold tracking-tight text-ink block truncate">
-              {catalog.contacts.hospitalName}
+            <span className="font-serif text-base sm:text-xl font-semibold tracking-tight text-ink block truncate">
+              {hospital.shortName}
             </span>
-            <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-botanical block truncate">
-              Est. <RollingNumber value={catalog.contacts.established} triggerOnView={false} /> &middot;
-              Chembur, Mumbai
+            <span className="font-mono text-[9px] sm:text-[10px] uppercase tracking-[0.16em] text-botanical block truncate">
+              Est. 1987 &middot; Multispeciality
             </span>
           </div>
         </Link>
 
-        {/* Desktop Multi-Page Navigation with Origin-Aware Links & Accessible Dropdown Menus */}
-        <div className="hidden lg:flex items-center gap-6 text-sm font-medium text-slateink">
+        {/* Focused 5-Link Desktop Navigation */}
+        <div className="hidden lg:flex items-center gap-7 text-sm font-medium text-slateink">
           <NavLink
             to="/"
             end
@@ -129,110 +97,16 @@ export function Navbar({ hospital, catalog }: NavbarProps) {
             Home
           </NavLink>
 
-          {/* About Dropdown */}
-          <div
-            className="relative"
-            onMouseEnter={() => setOpenDropdown("about")}
-            onMouseLeave={() => setOpenDropdown(null)}
+          <NavLink
+            to="/specialities"
+            onMouseEnter={originProps.onMouseEnter}
+            className={`nav-link py-2 hover:text-botanical transition-colors whitespace-nowrap ${
+              specActive ? "is-active" : ""
+            }`}
           >
-            <button
-              type="button"
-              onMouseEnter={originProps.onMouseEnter}
-              onClick={() => setOpenDropdown((prev) => (prev === "about" ? null : "about"))}
-              aria-expanded={openDropdown === "about"}
-              className={`nav-link py-2 inline-flex items-center gap-1 hover:text-botanical transition-colors whitespace-nowrap ${
-                aboutActive ? "is-active" : ""
-              }`}
-            >
-              <span>About</span>
-              <ChevronDownIcon
-                className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                  openDropdown === "about" ? "rotate-180" : ""
-                }`}
-              />
-            </button>
+            Specialities
+          </NavLink>
 
-            {openDropdown === "about" && (
-              <div className="absolute left-0 top-full pt-2 w-64 z-50">
-                <div className="bg-paper border-2 border-pine p-2 editorial-frame space-y-0.5">
-                  {ABOUT_LINKS.map((item) => (
-                    <Link
-                      key={item.to}
-                      to={item.to}
-                      className={`block px-3.5 py-2.5 text-xs font-medium transition-colors ${
-                        location.pathname === item.to
-                          ? "bg-sage-wash text-botanical font-semibold border-l-2 border-botanical"
-                          : "text-ink hover:bg-sage-wash"
-                      }`}
-                    >
-                      {item.label}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-
-          {/* Specialities Mega Dropdown (All 19 Departments) */}
-          <div
-            className="relative"
-            onMouseEnter={() => setOpenDropdown("specialities")}
-            onMouseLeave={() => setOpenDropdown(null)}
-          >
-            <button
-              type="button"
-              onMouseEnter={originProps.onMouseEnter}
-              onClick={() =>
-                setOpenDropdown((prev) => (prev === "specialities" ? null : "specialities"))
-              }
-              aria-expanded={openDropdown === "specialities"}
-              className={`nav-link py-2 inline-flex items-center gap-1 hover:text-botanical transition-colors whitespace-nowrap ${
-                specActive ? "is-active" : ""
-              }`}
-            >
-              <span>Specialities</span>
-              <ChevronDownIcon
-                className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                  openDropdown === "specialities" ? "rotate-180" : ""
-                }`}
-              />
-            </button>
-
-            {openDropdown === "specialities" && (
-              <div className="absolute -left-24 top-full pt-2 w-[560px] z-50">
-                <div className="bg-paper border-2 border-pine p-4 editorial-frame">
-                  <div className="flex items-center justify-between border-b border-sage-border pb-2.5 mb-3">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-botanical font-semibold">
-                      19 Clinical Departments
-                    </span>
-                    <Link
-                      to="/specialities"
-                      className="font-mono text-[11px] font-semibold text-cobalt hover:underline"
-                    >
-                      View All Specialities &rarr;
-                    </Link>
-                  </div>
-                  <div className="grid grid-cols-2 gap-1">
-                    {FEATURED_SPECIALITIES.map((spec) => (
-                      <Link
-                        key={spec.slug}
-                        to={`/specialities/${spec.slug}`}
-                        className={`px-2.5 py-2 text-xs transition-colors truncate ${
-                          location.pathname === `/specialities/${spec.slug}`
-                            ? "bg-sage-wash text-botanical font-semibold"
-                            : "text-ink hover:bg-sage-wash"
-                        }`}
-                      >
-                        {spec.label}
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            )}
-          </div>
-
-          {/* Doctors direct link */}
           <NavLink
             to="/doctors"
             onMouseEnter={originProps.onMouseEnter}
@@ -245,37 +119,37 @@ export function Navbar({ hospital, catalog }: NavbarProps) {
             Doctors
           </NavLink>
 
-          {/* Media & Community Dropdown */}
+          {/* Single Clean "Hospital & Media" Dropdown holding About/Research/CSR/Gallery/Videos/Blog */}
           <div
             className="relative"
-            onMouseEnter={() => setOpenDropdown("media")}
+            onMouseEnter={() => setOpenDropdown("about")}
             onMouseLeave={() => setOpenDropdown(null)}
           >
             <button
               type="button"
               onMouseEnter={originProps.onMouseEnter}
-              onClick={() => setOpenDropdown((prev) => (prev === "media" ? null : "media"))}
-              aria-expanded={openDropdown === "media"}
+              onClick={() => setOpenDropdown((prev) => (prev === "about" ? null : "about"))}
+              aria-expanded={openDropdown === "about"}
               className={`nav-link py-2 inline-flex items-center gap-1 hover:text-botanical transition-colors whitespace-nowrap ${
-                mediaActive ? "is-active" : ""
+                exploreActive ? "is-active" : ""
               }`}
             >
-              <span>Media</span>
+              <span>About &amp; Media</span>
               <ChevronDownIcon
                 className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                  openDropdown === "media" ? "rotate-180" : ""
+                  openDropdown === "about" ? "rotate-180" : ""
                 }`}
               />
             </button>
 
-            {openDropdown === "media" && (
+            {openDropdown === "about" && (
               <div className="absolute left-0 top-full pt-2 w-60 z-50">
-                <div className="bg-paper border-2 border-pine p-2 editorial-frame space-y-0.5">
-                  {MEDIA_LINKS.map((item) => (
+                <div className="bg-paper border-2 border-pine p-1.5 editorial-frame space-y-0.5">
+                  {EXPLORE_LINKS.map((item) => (
                     <Link
                       key={item.to}
                       to={item.to}
-                      className={`block px-3.5 py-2.5 text-xs font-medium transition-colors ${
+                      className={`block px-3.5 py-2 text-xs font-medium transition-colors ${
                         location.pathname === item.to
                           ? "bg-sage-wash text-botanical font-semibold border-l-2 border-botanical"
                           : "text-ink hover:bg-sage-wash"
@@ -298,22 +172,15 @@ export function Navbar({ hospital, catalog }: NavbarProps) {
               }`
             }
           >
-            Contact Us
+            Contact
           </NavLink>
         </div>
 
-        <div className="flex items-center gap-2.5 shrink-0">
-          <a
-            href={catalog.contacts.phones.emergencyTel}
-            className="hidden xl:inline-flex items-center gap-1.5 border border-crimson text-crimson hover:bg-crimson hover:text-paper text-xs font-semibold px-3.5 py-2.5 min-h-[44px] transition-colors squash-press"
-          >
-            <PhoneIcon className="w-3.5 h-3.5 shrink-0" />
-            <span>Emergency</span>
-          </a>
-
+        {/* Single Clear CTA + Mobile Toggle */}
+        <div className="flex items-center gap-2 shrink-0">
           <Link
             to="/make-appointment"
-            className="hidden sm:inline-flex items-center justify-center bg-botanical hover:bg-pine text-paper text-xs sm:text-sm font-semibold px-5 py-3 border border-botanical hover:border-pine min-h-[44px] transition-colors squash-press"
+            className="hidden sm:inline-flex items-center justify-center bg-botanical hover:bg-pine text-paper text-xs font-semibold px-4 sm:px-5 py-2.5 border border-botanical min-h-[42px] transition-colors squash-press"
           >
             Book Appointment
           </Link>
@@ -331,7 +198,7 @@ export function Navbar({ hospital, catalog }: NavbarProps) {
         </div>
       </nav>
 
-      {/* Mobile Navigation Drawer */}
+      {/* Clean Mobile Drawer */}
       <div
         id="mobile-nav-drawer"
         className={`lg:hidden border-t border-sage-border bg-paper overflow-hidden transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
@@ -339,35 +206,41 @@ export function Navbar({ hospital, catalog }: NavbarProps) {
         }`}
       >
         <div className="px-4 py-3 space-y-1">
-          <Link
-            to="/"
-            className="flex items-center justify-between px-3 py-3 text-sm font-medium border-b border-sage-border/60 text-ink hover:bg-sage-wash min-h-[44px]"
-          >
-            <span>Home</span>
-            <span className="font-mono text-[11px] text-slateink">01</span>
-          </Link>
+          {[
+            { to: "/", label: "Home" },
+            { to: "/specialities", label: `Specialities (${catalog.specialities.length})` },
+            { to: "/doctors", label: `Our Doctors (${catalog.doctors.length})` },
+            { to: "/contact-us", label: "Contact & Directions" }
+          ].map((item) => (
+            <Link
+              key={item.to}
+              to={item.to}
+              className={`flex items-center justify-between px-3 py-3 text-sm font-medium border-b border-sage-border/60 min-h-[46px] ${
+                location.pathname === item.to ? "text-botanical font-semibold bg-sage-wash" : "text-ink"
+              }`}
+            >
+              <span>{item.label}</span>
+            </Link>
+          ))}
 
-          {/* Mobile About Accordion */}
           <div className="border-b border-sage-border/60">
             <button
               type="button"
-              onClick={() => setMobileAccordion((p) => (p === "about" ? null : "about"))}
-              className="w-full flex items-center justify-between px-3 py-3 text-sm font-medium text-ink min-h-[44px]"
+              onClick={() => setMobileMoreOpen((p) => !p)}
+              className="w-full flex items-center justify-between px-3 py-3 text-sm font-medium text-ink min-h-[46px]"
             >
-              <span>About, Doctors &amp; Research</span>
+              <span>About, Research, CSR &amp; Media</span>
               <ChevronDownIcon
-                className={`w-4 h-4 transition-transform ${
-                  mobileAccordion === "about" ? "rotate-180" : ""
-                }`}
+                className={`w-4 h-4 transition-transform ${mobileMoreOpen ? "rotate-180" : ""}`}
               />
             </button>
-            {mobileAccordion === "about" && (
-              <div className="pl-4 pb-2 space-y-1 bg-sage-wash/40">
-                {ABOUT_LINKS.map((item) => (
+            {mobileMoreOpen && (
+              <div className="pl-3 pb-2 grid grid-cols-2 gap-1 bg-sage-wash/40 p-2">
+                {EXPLORE_LINKS.map((item) => (
                   <Link
                     key={item.to}
                     to={item.to}
-                    className="block px-3 py-2 text-xs text-slateink hover:text-botanical"
+                    className="px-2.5 py-2 text-xs text-slateink hover:text-botanical bg-paper border border-sage-border/60"
                   >
                     {item.label}
                   </Link>
@@ -376,69 +249,10 @@ export function Navbar({ hospital, catalog }: NavbarProps) {
             )}
           </div>
 
-          <Link
-            to="/specialities"
-            className="flex items-center justify-between px-3 py-3 text-sm font-medium border-b border-sage-border/60 text-ink hover:bg-sage-wash min-h-[44px]"
-          >
-            <span>All 19 Specialities</span>
-            <span className="font-mono text-[11px] text-botanical">19 Depts</span>
-          </Link>
-
-          <Link
-            to="/doctors"
-            className="flex items-center justify-between px-3 py-3 text-sm font-medium border-b border-sage-border/60 text-ink hover:bg-sage-wash min-h-[44px]"
-          >
-            <span>Our Doctors</span>
-            <span className="font-mono text-[11px] text-botanical">35 Specialists</span>
-          </Link>
-
-          {/* Mobile Media Accordion */}
-          <div className="border-b border-sage-border/60">
-            <button
-              type="button"
-              onClick={() => setMobileAccordion((p) => (p === "media" ? null : "media"))}
-              className="w-full flex items-center justify-between px-3 py-3 text-sm font-medium text-ink min-h-[44px]"
-            >
-              <span>Media, Videos &amp; Blog</span>
-              <ChevronDownIcon
-                className={`w-4 h-4 transition-transform ${
-                  mobileAccordion === "media" ? "rotate-180" : ""
-                }`}
-              />
-            </button>
-            {mobileAccordion === "media" && (
-              <div className="pl-4 pb-2 space-y-1 bg-sage-wash/40">
-                {MEDIA_LINKS.map((item) => (
-                  <Link
-                    key={item.to}
-                    to={item.to}
-                    className="block px-3 py-2 text-xs text-slateink hover:text-botanical"
-                  >
-                    {item.label}
-                  </Link>
-                ))}
-              </div>
-            )}
-          </div>
-
-          <Link
-            to="/contact-us"
-            className="flex items-center justify-between px-3 py-3 text-sm font-medium border-b border-sage-border/60 text-ink hover:bg-sage-wash min-h-[44px]"
-          >
-            <span>Contact &amp; Directions</span>
-            <span className="font-mono text-[11px] text-slateink">Chembur</span>
-          </Link>
-
-          <div className="pt-2 pb-1 grid grid-cols-2 gap-2">
-            <a
-              href={catalog.contacts.phones.emergencyTel}
-              className="text-center border border-crimson text-crimson font-semibold text-xs py-3.5 min-h-[44px] flex items-center justify-center"
-            >
-              24×7 Emergency
-            </a>
+          <div className="pt-2 pb-1">
             <Link
               to="/make-appointment"
-              className="text-center bg-botanical text-paper font-semibold text-xs py-3.5 min-h-[44px] flex items-center justify-center"
+              className="w-full text-center bg-botanical text-paper font-semibold text-sm py-3.5 min-h-[46px] flex items-center justify-center"
             >
               Book Appointment
             </Link>

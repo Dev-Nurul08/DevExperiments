@@ -1,7 +1,6 @@
 import { Link } from "react-router-dom";
 import type { HospitalCatalog, HospitalProfile } from "../types/hospital";
-import { ArrowUpIcon, ArrowUpRightIcon, MailIcon, MapPinIcon, PhoneIcon } from "./Icons";
-import { OriginButton } from "./MotionPrimitives";
+import { ArrowUpIcon, MailIcon, PhoneIcon } from "./Icons";
 import { interruptibleScrollTo } from "../hooks/useSpring";
 
 interface FooterProps {
@@ -10,251 +9,158 @@ interface FooterProps {
   onOpenCraftSpecs: () => void;
 }
 
-const FOOTER_QUICK_LINKS = [
+const COMPACT_LINKS = [
   { to: "/", label: "Home" },
   { to: "/about-us", label: "About Us" },
-  { to: "/doctors", label: "Our Doctors" },
-  { to: "/core-team", label: "Core Team" },
+  { to: "/doctors", label: "Doctors" },
   { to: "/specialities", label: "Specialities" },
-  { to: "/gallery", label: "Photo Gallery" },
-  { to: "/videos", label: "Videos & Shorts" },
+  { to: "/gallery", label: "Gallery" },
+  { to: "/videos", label: "Videos" },
   { to: "/research", label: "Research" },
-  { to: "/csr-activities", label: "CSR Activities" },
-  { to: "/testimonials", label: "Testimonials" },
-  { to: "/blog", label: "Health Blog" },
-  { to: "/make-appointment", label: "Make Appointment" },
-  { to: "/contact-us", label: "Contact Us" }
-];
-
-const FOOTER_TOP_SPECIALITIES = [
-  { to: "/specialities/cardiology", label: "Cardiology & Cardiac Surgery" },
-  { to: "/specialities/cardiac-rehab", label: "Cardiac Rehab" },
-  { to: "/specialities/nephrology", label: "Nephrology" },
-  { to: "/specialities/gastroenterology-digestive-care", label: "Gastroenterology (Digestive Care)" },
-  { to: "/specialities/neurology-brain-nervous-system-care", label: "Neurology (Brain & Nervous System)" },
-  { to: "/specialities/endocrinology", label: "Endocrinology" },
-  { to: "/specialities/pulmonology", label: "Pulmonology" },
-  { to: "/specialities/diabetology", label: "Diabetology" },
-  { to: "/specialities/orthopedic", label: "Orthopedic" },
-  { to: "/specialities/general-surgery", label: "General Surgery" },
-  { to: "/specialities/urology", label: "Urology" },
-  { to: "/specialities/ophthalmology", label: "Ophthalmology" }
+  { to: "/csr-activities", label: "CSR" },
+  { to: "/testimonials", label: "Reviews" },
+  { to: "/blog", label: "Blog" },
+  { to: "/make-appointment", label: "Book" },
+  { to: "/contact-us", label: "Contact" }
 ];
 
 export function Footer({ hospital, catalog, onOpenCraftSpecs }: FooterProps) {
   return (
     <footer className="bg-pine text-paper pb-20 lg:pb-0 border-t-4 border-sprout">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-        {/* Top Row: Brand Crest + Actions */}
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 border-b border-botanical/60 pb-10">
-          <div className="flex items-center gap-4">
-            <div className="bg-paper p-2 border border-sprout shrink-0">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-6">
+        {/* Compact 3-Column Row */}
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start border-b border-botanical/60 pb-6">
+          {/* Col 1: Brand & Address */}
+          <div className="md:col-span-4 flex items-start gap-3">
+            <div className="bg-paper p-1.5 border border-sprout shrink-0">
               <img
                 src={hospital.assets.logo}
-                alt="Rane Hospital Pvt. Ltd. crest"
-                width={52}
-                height={52}
-                className="w-12 h-12 object-contain logo-blend block"
+                alt="Rane Hospital crest"
+                width={40}
+                height={40}
+                className="w-9 h-9 object-contain logo-blend block"
               />
             </div>
-            <div>
-              <h2 className="font-serif text-2xl font-semibold text-paper">
+            <div className="min-w-0">
+              <h2 className="font-serif text-lg font-semibold text-paper">
                 {catalog.contacts.hospitalName}
               </h2>
-              <p className="text-xs text-sage-mist mt-1">
-                {catalog.contacts.tagline} &middot; Serving Since {catalog.contacts.established}
+              <p className="text-xs text-sage-mist mt-0.5 leading-relaxed">
+                {catalog.contacts.address.formatted}
               </p>
             </div>
           </div>
 
-          <div className="flex flex-wrap items-center gap-3">
-            <OriginButton
-              type="button"
-              rippleColor="rgba(27, 59, 30, 0.2)"
-              onClick={() => interruptibleScrollTo(0)}
-              className="!w-auto bg-sprout hover:bg-paper text-pine font-semibold text-xs uppercase tracking-wider px-5 py-3 min-h-[44px]"
-            >
-              <ArrowUpIcon className="w-3.5 h-3.5" />
-              <span>Back to Top</span>
-            </OriginButton>
-
-            <button
-              type="button"
-              onClick={onOpenCraftSpecs}
-              className="border border-sprout/50 hover:border-sprout text-sprout font-mono text-xs px-4 py-3 min-h-[44px] squash-press"
-            >
-              19 UX &amp; Motion Specs
-            </button>
-          </div>
-        </div>
-
-        {/* Multi-column Sitemap Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 py-10 border-b border-botanical/60">
-          {/* Quick Links */}
-          <div className="lg:col-span-3 space-y-4">
-            <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-sprout font-semibold">
-              Hospital Navigation
-            </h3>
-            <ul className="grid grid-cols-2 sm:grid-cols-1 gap-2 text-xs">
-              {FOOTER_QUICK_LINKS.map((item) => (
-                <li key={item.to}>
-                  <Link
-                    to={item.to}
-                    className="text-sage-mist hover:text-paper transition-colors inline-block py-0.5"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
+          {/* Col 2: Compact Navigation Links */}
+          <div className="md:col-span-4">
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-sprout mb-2">
+              Quick Links
+            </p>
+            <div className="grid grid-cols-3 gap-x-3 gap-y-1.5 text-xs">
+              {COMPACT_LINKS.map((item) => (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  className="text-sage-mist hover:text-paper transition-colors truncate"
+                >
+                  {item.label}
+                </Link>
               ))}
-            </ul>
+            </div>
           </div>
 
-          {/* Clinical Specialities */}
-          <div className="lg:col-span-4 space-y-4">
-            <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-sprout font-semibold">
-              Clinical Specialities
-            </h3>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 text-xs">
-              {FOOTER_TOP_SPECIALITIES.map((item) => (
-                <li key={item.to}>
-                  <Link
-                    to={item.to}
-                    className="text-sage-mist hover:text-paper transition-colors inline-block py-0.5"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <Link
-              to="/specialities"
-              className="inline-flex items-center gap-1.5 font-mono text-[11px] text-sprout hover:underline pt-1"
+          {/* Col 3: Direct Contacts & Social */}
+          <div className="md:col-span-4 space-y-2 text-xs">
+            <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-sprout">
+              Helpline &amp; Online
+            </p>
+            <div className="flex flex-wrap gap-x-4 gap-y-1 font-mono text-[11px]">
+              <a
+                href={catalog.contacts.phones.emergencyTel}
+                className="inline-flex items-center gap-1 text-paper hover:text-sprout"
+              >
+                <PhoneIcon className="w-3 h-3 text-sprout" />
+                <span>24×7: {catalog.contacts.phones.emergency}</span>
+              </a>
+              <a
+                href={catalog.contacts.phones.appointmentTel}
+                className="inline-flex items-center gap-1 text-sage-mist hover:text-sprout"
+              >
+                <span>Appt: {catalog.contacts.phones.appointment}</span>
+              </a>
+            </div>
+            <a
+              href={`mailto:${catalog.contacts.emails.primary}`}
+              className="inline-flex items-center gap-1.5 font-mono text-[11px] text-sage-mist hover:text-paper"
             >
-              <span>Explore all 19 departments &rarr;</span>
-            </Link>
-          </div>
-
-          {/* Contact Numbers & Address */}
-          <div className="lg:col-span-5 space-y-4">
-            <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-sprout font-semibold">
-              Reach Rane Hospital
-            </h3>
-            <div className="space-y-3 text-xs text-sage-mist">
-              <div className="flex items-start gap-2.5">
-                <MapPinIcon className="w-4 h-4 text-sprout shrink-0 mt-0.5" />
-                <span>{catalog.contacts.address.formatted}</span>
-              </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-                <a
-                  href={catalog.contacts.phones.emergencyTel}
-                  className="flex items-center gap-2 border border-botanical px-3 py-2.5 text-paper hover:border-sprout transition-colors"
-                >
-                  <PhoneIcon className="w-3.5 h-3.5 text-sprout shrink-0" />
-                  <div>
-                    <span className="font-mono text-[9px] uppercase tracking-wider text-sprout block">
-                      24×7 Emergency
-                    </span>
-                    <span className="font-mono text-xs">{catalog.contacts.phones.emergency}</span>
-                  </div>
-                </a>
-
-                <a
-                  href={catalog.contacts.phones.appointmentTel}
-                  className="flex items-center gap-2 border border-botanical px-3 py-2.5 text-paper hover:border-sprout transition-colors"
-                >
-                  <PhoneIcon className="w-3.5 h-3.5 text-sprout shrink-0" />
-                  <div>
-                    <span className="font-mono text-[9px] uppercase tracking-wider text-sprout block">
-                      Appointments
-                    </span>
-                    <span className="font-mono text-xs">{catalog.contacts.phones.appointment}</span>
-                  </div>
-                </a>
-              </div>
-
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1">
-                <a
-                  href={catalog.contacts.phones.landlineTel}
-                  className="hover:text-paper transition-colors font-mono"
-                >
-                  Tel: {catalog.contacts.phones.landline}
-                </a>
-                <a
-                  href={`mailto:${catalog.contacts.emails.primary}`}
-                  className="inline-flex items-center gap-1.5 hover:text-paper transition-colors font-mono"
-                >
-                  <MailIcon className="w-3.5 h-3.5 text-sprout" />
-                  <span>{catalog.contacts.emails.primary}</span>
-                </a>
-                <a
-                  href={`mailto:${catalog.contacts.emails.secondary}`}
-                  className="inline-flex items-center gap-1.5 hover:text-paper transition-colors font-mono"
-                >
-                  <MailIcon className="w-3.5 h-3.5 text-sprout" />
-                  <span>{catalog.contacts.emails.secondary}</span>
-                </a>
-              </div>
-
-              {/* External Portal + Official Socials */}
-              <div className="pt-2 flex flex-wrap gap-2">
-                <a
-                  href={catalog.contacts.portals.driefcaseUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 bg-sprout text-pine font-semibold px-3.5 py-2 text-[11px] hover:bg-paper transition-colors"
-                >
-                  <span>Driefcase Booking Portal</span>
-                  <ArrowUpRightIcon className="w-3 h-3" />
-                </a>
-                <a
-                  href={catalog.contacts.social.youtube}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 border border-botanical hover:border-sprout px-3 py-2 text-[11px] text-paper transition-colors"
-                >
-                  <span>YouTube</span>
-                  <ArrowUpRightIcon className="w-3 h-3" />
-                </a>
-                <a
-                  href={catalog.contacts.social.instagram}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 border border-botanical hover:border-sprout px-3 py-2 text-[11px] text-paper transition-colors"
-                >
-                  <span>Instagram</span>
-                  <ArrowUpRightIcon className="w-3 h-3" />
-                </a>
-                <a
-                  href={catalog.contacts.social.facebook}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 border border-botanical hover:border-sprout px-3 py-2 text-[11px] text-paper transition-colors"
-                >
-                  <span>Facebook</span>
-                  <ArrowUpRightIcon className="w-3 h-3" />
-                </a>
-                <a
-                  href={catalog.contacts.social.linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 border border-botanical hover:border-sprout px-3 py-2 text-[11px] text-paper transition-colors"
-                >
-                  <span>LinkedIn</span>
-                  <ArrowUpRightIcon className="w-3 h-3" />
-                </a>
-              </div>
+              <MailIcon className="w-3.5 h-3.5 text-sprout" />
+              <span>{catalog.contacts.emails.primary}</span>
+            </a>
+            <div className="flex flex-wrap gap-x-3 gap-y-1 pt-1 text-[11px] text-sprout font-mono">
+              <a
+                href={catalog.contacts.portals.driefcaseUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+              >
+                Driefcase &nearr;
+              </a>
+              <a
+                href={catalog.contacts.social.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+              >
+                YouTube
+              </a>
+              <a
+                href={catalog.contacts.social.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+              >
+                Instagram
+              </a>
+              <a
+                href={catalog.contacts.social.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+              >
+                Facebook
+              </a>
+              <a
+                href={catalog.contacts.social.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline"
+              >
+                LinkedIn
+              </a>
             </div>
           </div>
         </div>
 
-        {/* Bottom Copyright & Coordinates */}
-        <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-sage-mist font-mono">
-          <p>&copy; Rane Hospital Pvt. Ltd., Chembur West, Mumbai {hospital.address.pincode}</p>
-          <p>
-            GPS {hospital.coordinates.lat.toFixed(4)}&deg; N, {hospital.coordinates.lon.toFixed(4)}
-            &deg; E &middot; NABH Entry-Level Accredited
-          </p>
+        {/* Bottom Legal & Craft Specs Row */}
+        <div className="flex flex-wrap items-center justify-between gap-3 text-[11px] text-sage-mist font-mono">
+          <p>&copy; {catalog.contacts.hospitalName} &middot; Serving Since 1987 &middot; NABH Accredited</p>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={onOpenCraftSpecs}
+              className="border border-sprout/40 hover:border-sprout text-sprout px-2.5 py-1.5 squash-press"
+            >
+              19 UX Specs
+            </button>
+            <button
+              type="button"
+              onClick={() => interruptibleScrollTo(0)}
+              className="inline-flex items-center gap-1 bg-sprout text-pine font-semibold px-3 py-1.5 hover:bg-paper transition-colors squash-press"
+            >
+              <ArrowUpIcon className="w-3 h-3" />
+              <span>Top</span>
+            </button>
+          </div>
         </div>
       </div>
     </footer>

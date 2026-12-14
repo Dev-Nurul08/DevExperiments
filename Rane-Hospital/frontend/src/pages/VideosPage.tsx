@@ -70,13 +70,13 @@ export function VideosPage({ catalog }: VideosPageProps) {
               </p>
             </div>
 
-            <div className="flex flex-wrap gap-2">
+            <div className="flex overflow-x-auto sm:flex-wrap gap-2 pb-1 sm:pb-0">
               {categories.map((cat) => (
                 <button
                   key={cat}
                   type="button"
                   onClick={() => setSelectedCategory(cat)}
-                  className={`px-3.5 py-2 text-xs font-medium border transition-colors squash-press ${
+                  className={`shrink-0 whitespace-nowrap px-3.5 py-2 text-xs font-medium border transition-colors squash-press ${
                     selectedCategory === cat
                       ? "bg-botanical text-paper border-botanical"
                       : "bg-paper text-ink border-sage-border hover:border-botanical"

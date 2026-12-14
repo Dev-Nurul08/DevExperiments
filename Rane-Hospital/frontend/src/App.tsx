@@ -97,7 +97,7 @@ function AppShell() {
         Skip to main content
       </a>
 
-      <TopRibbon hospital={hospital} catalog={catalog} apiLatencyMs={apiLatencyMs} />
+      <TopRibbon catalog={catalog} apiLatencyMs={apiLatencyMs} />
       <Navbar hospital={hospital} catalog={catalog} />
 
       <main id="main-content">
