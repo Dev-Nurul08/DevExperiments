@@ -278,6 +278,8 @@ async function writeInquiriesAtomic(filePath, records) {
 export function createApp(options = {}) {
   const leadPath = options.leadPath || DEFAULT_LEAD_PATH;
   const catalogPath = options.catalogPath || DEFAULT_CATALOG_PATH;
+  const preloadedLead = options.preloadedLead || null;
+  const preloadedCatalog = options.preloadedCatalog || null;
   const inquiriesPath = options.inquiriesPath || DEFAULT_INQUIRIES_PATH;
   const distDir = options.distDir || DEFAULT_DIST_DIR;
 
@@ -298,8 +300,13 @@ export function createApp(options = {}) {
 
   app.get("/api/hospital", async (_req, res, next) => {
     try {
-      const rawLead = await fsp.readFile(leadPath, "utf8");
-      const lead = JSON.parse(rawLead);
+      let lead = preloadedLead;
+      try {
+        const rawLead = await fsp.readFile(leadPath, "utf8");
+        lead = JSON.parse(rawLead);
+      } catch (readErr) {
+        if (!lead) throw readErr;
+      }
       res.json(buildHospitalProfile(lead));
     } catch (err) {
       next(err);
@@ -308,8 +315,14 @@ export function createApp(options = {}) {
 
   app.get("/api/catalog", async (_req, res, next) => {
     try {
-      const rawCatalog = await fsp.readFile(catalogPath, "utf8");
-      res.json(JSON.parse(rawCatalog));
+      let catalog = preloadedCatalog;
+      try {
+        const rawCatalog = await fsp.readFile(catalogPath, "utf8");
+        catalog = JSON.parse(rawCatalog);
+      } catch (readErr) {
+        if (!catalog) throw readErr;
+      }
+      res.json(catalog);
     } catch (err) {
       next(err);
     }
