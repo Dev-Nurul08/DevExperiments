@@ -5,7 +5,7 @@ import type {
   InquiryLookupResult,
   InquiryReceipt
 } from "../types/hospital";
-import rawCatalog from "../../../backend/data/hospital_catalog.json";
+import rawCatalog from "../data/hospital_catalog.json";
 
 export const STATIC_HOSPITAL_CATALOG = rawCatalog as HospitalCatalog;
 

@@ -1,0 +1,1363 @@
+{
+  "assets": {
+    "building": "/media/brand/hospital-building.png",
+    "heartHero": "/media/brand/cardiac-care.webp",
+    "middayArticle": "/media/brand/midday-article.webp",
+    "reviewQr": "/media/brand/review-qr.jpeg",
+    "nabhCert": "/media/certificates/nabh-certificate.jpg",
+    "nabhLogo": "/media/certificates/nabh-logo.png",
+    "kayakalpCert": "/media/certificates/kayakalp-certificate.jpg",
+    "research1": "/media/research/research-1.jpg",
+    "research2": "/media/research/research-2.jpg"
+  },
+  "doctors": [
+    {
+      "id": "dr-sandip-rane",
+      "name": "Dr. Sandip Rane",
+      "qualification": "MD(Med), DM(Card), INTERVENTIONAL CARDIOLOGIST",
+      "department": "Cardiology & Cardiac Surgery",
+      "isCoreTeam": true,
+      "photo": "/media/doctors/dr-sandip-rane.png",
+      "bio": ""
+    },
+    {
+      "id": "dr-rajnikant-khokhani",
+      "name": "Dr. Rajnikant Khokhani",
+      "qualification": "MD (Med), Ex prof of Medicine,LTMGH.",
+      "department": "General Medicine",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-rajnikant-khokhani.jpg",
+      "bio": ""
+    },
+    {
+      "id": "dr-bhaskar-shah",
+      "name": "Dr. Bhaskar Shah",
+      "qualification": "MD. DM CARDIOLOGY, INTERVENTIONAL CARDIOLOGIST",
+      "department": "Cardiology & Cardiac Surgery",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-bhaskar-shah.webp",
+      "bio": ""
+    },
+    {
+      "id": "dr-nitin-bote",
+      "name": "Dr. Nitin Bote",
+      "qualification": "MD. DM CARDIOLOGY, INTERVENTIONAL CARDIOLOGIST",
+      "department": "Cardiology & Cardiac Surgery",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-nitin-bote.png",
+      "bio": ""
+    },
+    {
+      "id": "dr-mukesh-parikh",
+      "name": "Dr. Mukesh Parikh",
+      "qualification": "MD. DM CARDIOLOGY, INTERVENTIONAL CARDIOLOGIST",
+      "department": "Cardiology & Cardiac Surgery",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-mukesh-parikh.webp",
+      "bio": ""
+    },
+    {
+      "id": "dr-uday-jadhav",
+      "name": "Dr. Uday Jadhav",
+      "qualification": "M.B.B.S., MS Mch, CARDIAC SURGEON (CVTS)",
+      "department": "Cardiology & Cardiac Surgery",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-uday-jadhav.jpg",
+      "bio": ""
+    },
+    {
+      "id": "dr-manglesh-nimbalkar",
+      "name": "Dr. Manglesh Nimbalkar",
+      "qualification": "MD pediatrics FCFMG fellow ( ped & fetal cardiology KEMH & TJU, CHOP USA) fellow ( SCAI USA)",
+      "department": "Cardiology & Cardiac Surgery",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-manglesh-nimbalkar.jpg",
+      "bio": ""
+    },
+    {
+      "id": "dr-amaya-udyavar",
+      "name": "Dr. Amaya Udyavar",
+      "qualification": "MD medicine DM DNB (cardiology)",
+      "department": "Cardiology & Cardiac Surgery",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-amaya-udyavar.jpg",
+      "bio": ""
+    },
+    {
+      "id": "dr-samir-rane",
+      "name": "Dr. Samir Rane",
+      "qualification": "MD. DM CARDIOLOGY and ELECTROPHYSIOLOGY, CARDIOLOGIST",
+      "department": "Cardiology & Cardiac Surgery",
+      "isCoreTeam": true,
+      "photo": "/media/doctors/dr-samir-rane.webp",
+      "bio": ""
+    },
+    {
+      "id": "dr-girish-kolambe",
+      "name": "Dr Girish Kolambe",
+      "qualification": "M.B.B.S., MD.DM CARDIOLOGY- INTERVENTIONAL CARDIOLOGIST",
+      "department": "Cardiology & Cardiac Surgery",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-girish-kolambe.png",
+      "bio": ""
+    },
+    {
+      "id": "dr-jayesh-desai",
+      "name": "Dr. Jayesh Desai",
+      "qualification": "MD medicine DNB nephrology DM nephrology",
+      "department": "Nephrology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-jayesh-desai.jpg",
+      "bio": ""
+    },
+    {
+      "id": "dr-nikhil-saxena",
+      "name": "Dr Nikhil Saxena",
+      "qualification": "M.B.B.S., DM, DNB (NEPHROLOGY), NEPHROLOGIST",
+      "department": "Nephrology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-nikhil-saxena.webp",
+      "bio": ""
+    },
+    {
+      "id": "dr-sachet-chandak",
+      "name": "Dr. Sachet Chandak",
+      "qualification": "MBBS, DNB (GASTROENTROLOGY), MRCP ESEGN (UK)",
+      "department": "Gastroenterology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-sachet-chandak.webp",
+      "bio": "Consultant Gastroenterologist (DNB Gastroenterology, Bombay Hospital; MRCP ESEGN UK) experienced in therapeutic endoscopy including ERCP, EUS, stenting, and GI procedures."
+    },
+    {
+      "id": "dr-ramesh-patankar",
+      "name": "Dr. Ramesh Patankar",
+      "qualification": "MBBS , MD, DM NEUROLOGY",
+      "department": "Neurology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-ramesh-patankar.webp",
+      "bio": "Senior Neurologist in Chembur, Mumbai with 41+ years of experience (MBBS, MD General Medicine, DM Neurology Bombay Hospital) treating neurological disorders and stroke."
+    },
+    {
+      "id": "dr-aditya-audhankar",
+      "name": "Dr. Aditya Audhankar",
+      "qualification": "M.B.B.S., MD, DNB (NEUROLOGY), NEUROLOGIST",
+      "department": "Neurology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-aditya-audhankar.webp",
+      "bio": ""
+    },
+    {
+      "id": "dr-nivedita-moulick",
+      "name": "Dr. Nivedita Moulick",
+      "qualification": "Endocronologist",
+      "department": "Endocrinology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-nivedita-moulick.png",
+      "bio": "Senior Endocrinologist and Internal Medicine specialist with over 48 years of clinical experience (MBBS, DNB General Medicine from LTMM College Sion, FICP)."
+    },
+    {
+      "id": "dr-swapnil-thorave",
+      "name": "Dr. Swapnil Thorave",
+      "qualification": "M.B.B.S., DTCD, DNB - PULMONARY MEDICINE (PULMONOLOGIST)",
+      "department": "Pulmonology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-swapnil-thorave.webp",
+      "bio": ""
+    },
+    {
+      "id": "dr-tushar-rane",
+      "name": "Dr. Tushar Rane",
+      "qualification": "M.B.B.S., FCPS, GENERAL PHYSICIAN",
+      "department": "General Medicine",
+      "isCoreTeam": true,
+      "photo": "/media/doctors/dr-tushar-rane.webp",
+      "bio": ""
+    },
+    {
+      "id": "dr-swaroop-hegde",
+      "name": "Dr. Swaroop Hegde",
+      "qualification": "MBBS, MD, General Medicine",
+      "department": "General Medicine",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-swaroop-hegde.webp",
+      "bio": ""
+    },
+    {
+      "id": "dr-kavita-rane",
+      "name": "Dr. Kavita Rane",
+      "qualification": "M.B.B.S., D, DIABETOLOGY, DIABETOLOGIST",
+      "department": "Diabetology",
+      "isCoreTeam": true,
+      "photo": "/media/doctors/dr-kavita-rane.png",
+      "bio": ""
+    },
+    {
+      "id": "dr-vedant-ghuse",
+      "name": "Dr. Vedant Ghuse",
+      "qualification": "M.B.B.S., MD, DERMATOLOGY, DERMATOLOGIST",
+      "department": "Dermatology",
+      "isCoreTeam": true,
+      "photo": "/media/doctors/dr-vedant-ghuse.png",
+      "bio": "Qualified Consultant Dermatologist, Trichologist, Venereologist, and Cosmetologist (MBBS NKPSIMS Nagpur, MD Dermatology MGMUHS Mumbai) with specialized training in dermatological laser procedures."
+    },
+    {
+      "id": "dr-bharat-pandya",
+      "name": "Dr. Bharat Pandya",
+      "qualification": "M.B.B.S., HAEMATOLOGY, HAEMATOLOGIST",
+      "department": "Hematology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-bharat-pandya.jpeg",
+      "bio": ""
+    },
+    {
+      "id": "dr-ashutosh-kharche",
+      "name": "Dr. Ashutosh Kharche",
+      "qualification": "M.B.B.S., MD, FVIR VASCULAR & INTERVENTIONAL RADIOLOGIST",
+      "department": "Radiology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-ashutosh-kharche.png",
+      "bio": ""
+    },
+    {
+      "id": "dr-nishant-aditya",
+      "name": "Dr. Nishant Aditya",
+      "qualification": "MD, RADIODIAGNOSIS",
+      "department": "Radiology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-nishant-aditya.png",
+      "bio": ""
+    },
+    {
+      "id": "dr-santosh-palkar",
+      "name": "Dr. Santosh Palkar",
+      "qualification": "M.B.B.S., MS Mch, DNB - UROLOGY",
+      "department": "Urology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-santosh-palkar.webp",
+      "bio": ""
+    },
+    {
+      "id": "dr-satyajit-patnaik",
+      "name": "Dr. Satyajit Patnaik",
+      "qualification": "M.B.B.S., MS,Mch (UROLOGY), UROLOGIST",
+      "department": "Urology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-satyajit-patnaik.webp",
+      "bio": "Urologist, Andrologist, and Kidney Transplant Surgeon (MBBS, MS, MCh Urology) specializing in minimally invasive endourology and urological surgery."
+    },
+    {
+      "id": "dr-priyanka-chilbule",
+      "name": "Dr Priyanka Chilbule",
+      "qualification": "MBBS; MS ( General Surgery) MCh (Plastic, Cosmetic and Reconstructive surgery) Fellowship in Facial Aesthetics Fellowship in Onco- reconstruction (Tata memorial hospital) Plastic, Reconstructive & Cosmetic Surgeon",
+      "department": "Plastic Surgery",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-priyanka-chilbule.png",
+      "bio": "Plastic, Reconstructive & Cosmetic Surgeon (MBBS, MS General Surgery, MCh Plastic Surgery) with fellowships in Facial Aesthetics and Onco-reconstruction (Tata Memorial Hospital)."
+    },
+    {
+      "id": "dr-aashik-shetty",
+      "name": "Dr Aashik Shetty",
+      "qualification": "MBBS , MS ( General Surgery) FMAS, DMAS ( Laparoscopic Surgery) FMAS ( Minimal Access Bariatric Surgery) General, Laparoscopic & Ano-rectal Surgeon",
+      "department": "General Surgery",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-aashik-shetty.png",
+      "bio": ""
+    },
+    {
+      "id": "dr-parmeshwar-talabadi",
+      "name": "Dr. Parmeshwar Talabadi",
+      "qualification": "M.B.B.S., MS, DNB, GENERAL SURGEON",
+      "department": "General Surgery",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-parmeshwar-talabadi.jpg",
+      "bio": ""
+    },
+    {
+      "id": "dr-debashish-das",
+      "name": "Dr. Debashish Das",
+      "qualification": "MBBS, MS General Surgery, Laparoscopic Surgeon",
+      "department": "General Surgery",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-debashish-das.jpg",
+      "bio": ""
+    },
+    {
+      "id": "dr-kishor-manek",
+      "name": "Dr. Kishor Manek",
+      "qualification": "MS, ORTHO, ORTHOPAEDIC SURGEON",
+      "department": "Orthopedic",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-kishor-manek.webp",
+      "bio": ""
+    },
+    {
+      "id": "dr-prajyot-jagtap",
+      "name": "Dr. Prajyot Jagtap",
+      "qualification": "MS, ORTHO, ORTHOPAEDIC SURGEON",
+      "department": "Orthopedic",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-prajyot-jagtap.jpg",
+      "bio": ""
+    },
+    {
+      "id": "dr-nandita-rane",
+      "name": "Dr. Nandita Rane",
+      "qualification": "M.B.B.S., MS, OPTHALMOLOGY, OPTHALMOLOGIST",
+      "department": "Ophthalmology",
+      "isCoreTeam": true,
+      "photo": "/media/doctors/dr-nandita-rane.png",
+      "bio": ""
+    },
+    {
+      "id": "dr-nikita-iyer",
+      "name": "Dr. Nikita Iyer",
+      "qualification": "M.B.B.S., MS ENT",
+      "department": "ENT",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/dr-nikita-iyer.webp",
+      "bio": "ENT / Otorhinolaryngologist (MBBS MUHS Nashik, MS ENT MGM Institute of Health Sciences) specializing in comprehensive ear, nose, and throat diagnosis and care."
+    },
+    {
+      "id": "ms-shefali-vaidya",
+      "name": "Ms. Shefali Vaidya",
+      "qualification": "PSYCHOLOGY, PSYCHOLOGIST",
+      "department": "Psychology",
+      "isCoreTeam": false,
+      "photo": "/media/doctors/ms-shefali-vaidya.jpeg",
+      "bio": "Clinical Psychologist and certified NLP practitioner offering REBT, CBT, psychological testing, and counseling for adults and families."
+    }
+  ],
+  "specialities": [
+    {
+      "slug": "cardiology",
+      "name": "Cardiology & Cardiac Surgery",
+      "image": "/media/specialities/cardiology.webp",
+      "summary": "Expert care for the diagnosis, treatment and prevention of heart diseases. Our cardiology team specializes in managing conditions like heart attack, heart failure, arrhythmia and coronary artery disease.",
+      "details": [
+        "We offer comprehensive cardiac care , including advanced diagnostics, angioplasty, bypass surgery and personalized treatment plans to support long-term heart health.",
+        "Regular heart check-ups, risk management and a healthy lifestyle play a key role in preventing cardiovascular diseases. Early diagnosis and timely treatment help ensure better outcomes and improved quality of life.",
+        "Our experienced cardiologists in Mumbai provide expert diagnosis and treatment for a wide range of heart conditions, from preventive care to complex procedures. With strong clinical expertise and a patient-first approach, we ensure personalized care, effective treatment and better heart health outcomes."
+      ],
+      "doctorIds": [
+        "dr-sandip-rane",
+        "dr-bhaskar-shah",
+        "dr-nitin-bote",
+        "dr-mukesh-parikh",
+        "dr-uday-jadhav",
+        "dr-manglesh-nimbalkar",
+        "dr-amaya-udyavar",
+        "dr-samir-rane",
+        "dr-girish-kolambe"
+      ]
+    },
+    {
+      "slug": "cardiac-rehab",
+      "name": "Cardiac Rehab",
+      "image": "/media/specialities/cardiac-rehab.webp",
+      "summary": "The Cardiac Rehabilitation Department at Rane Hospital and Medical Research Centre is dedicated to helping patients recover safely and effectively after heart-related illnesses, surgeries, and cardiac procedures. Our comprehensive rehabilitation program focuses on improving heart health, enhancing physical fitness, reducing risk factors, and promoting a healthier lifestyle under expert medical supervision.",
+      "details": [
+        "The department offers personalized rehabilitation plans that include supervised exercise training, cardiac monitoring, dietary counseling , lifestyle modification guidance, stress management, yoga therapy, and patient education. Our multidisciplinary team of cardiologists, rehabilitation specialists, physiotherapists, dieticians, and wellness experts work together to ensure holistic recovery and long-term cardiovascular wellness.",
+        "At Rane Hospital, we believe that cardiac rehabilitation is not only about recovery but also about prevention and improving quality of life. With advanced cardiac care facilities, specialized yoga programs for heart patients, and continuous patient support, we strive to help individuals regain confidence, strength, and independence after cardiac events",
+        "A structured, medically supervised program combining exercise, lifestyle changes, and education to support recovery and strengthen heart health."
+      ],
+      "doctorIds": [
+        "dr-sandip-rane",
+        "dr-bhaskar-shah",
+        "dr-nitin-bote",
+        "dr-mukesh-parikh",
+        "dr-uday-jadhav",
+        "dr-manglesh-nimbalkar",
+        "dr-amaya-udyavar",
+        "dr-samir-rane",
+        "dr-girish-kolambe"
+      ]
+    },
+    {
+      "slug": "nephrology",
+      "name": "Nephrology (Kidney Care)",
+      "image": "/media/specialities/nephrology.jpeg",
+      "summary": "Looking for the best nephrologist in Mumbai? Our nephrology department specializes in the diagnosis and treatment of a wide range of kidney conditions, including chronic kidney disease, kidney stones and kidney infections.",
+      "details": [
+        "We also manage related concerns such as high blood pressure (hypertension), electrolyte imbalances and fluid retention. Our team provides advanced care for patients requiring dialysis and supports kidney transplant evaluation and management.",
+        "With a focus on early detection and preventive care, we aim to improve kidney function and support long-term health and well-being.",
+        "Our experienced nephrologists in Mumbai combine advanced medical knowledge with a patient-focused approach to deliver accurate diagnosis and effective treatment. With strong clinical expertise and clear communication, we ensure personalized care to help you maintain optimal kidney health."
+      ],
+      "doctorIds": [
+        "dr-jayesh-desai",
+        "dr-nikhil-saxena"
+      ]
+    },
+    {
+      "slug": "gastroenterology-digestive-care",
+      "name": "Gastroenterology (Digestive Care)",
+      "image": "/media/specialities/gastroenterology-digestive-care.jpeg",
+      "summary": "Our experienced gastroenterologists in Mumbai combine advanced clinical expertise with a compassionate, patient-centered approach to deliver accurate diagnosis and effective treatment. With a focus on clear communication and comprehensive care, we ensure personalized support for every patient’s digestive health needs.",
+      "details": [
+        "Dr. Sachet Chandak completed his DNB Gastroenterology from the prestigious Bombay Hospital and Medical Research Centre, Mumbai, under the guidance of Dr. Deepak Amarapurkar.",
+        "After passing out, he worked as a Senior Registrar in gastroenterology at the Jagjivanram Western Railway Hospital, which has a reputation of one of the finest gastroenterology services in India.",
+        "He has worked as a Consultant Gastroenterologist for a year at the renowned Gujarat Cancer Research Institute (GCRI), Ahmedabad. During his tenure at the GCRI he attained enormous experience in therapeutic endoscopy like ERCP, Endoscopic Ultrasound (EUS) with FNACs and Biopsies, Metal stent placements, Stricture Dilatations, Banding."
+      ],
+      "doctorIds": [
+        "dr-sachet-chandak"
+      ]
+    },
+    {
+      "slug": "neurology-brain-nervous-system-care",
+      "name": "Neurology (Brain & Nervous System)",
+      "image": "/media/specialities/neurology-brain-nervous-system-care.jpeg",
+      "summary": "Neurology (Brain & Nervous System Care)",
+      "details": [
+        "Our experienced neurologists in Mumbai combine advanced clinical expertise with a compassionate, patient-centered approach to deliver effective diagnosis and treatment. With a focus on clear communication and comprehensive care, we provide personalized support for every patient’s neurological health needs.",
+        "Dr. Ramesh Patankar is a Neurologist in Chembur, Mumbai and has an experience of 41 years in this field.",
+        "Dr. Ramesh Patankar practices at Dr. Patankar’s Clinic in Chembur, Mumbai,S.L. Raheja Hospital – A Fortis Associate in Mahim, Mumbai and Aryan Hospital & Medical Centre in Kurla East, Mumbai. He completed MBBS from Marthwada University in 1985,MD – General Medicine from Aurangabad University in 1988 and DM – Neurology from Bombay Hospital in 1933."
+      ],
+      "doctorIds": [
+        "dr-ramesh-patankar",
+        "dr-aditya-audhankar"
+      ]
+    },
+    {
+      "slug": "endocrinology",
+      "name": "Endocrinology",
+      "image": "/media/specialities/endocrinology.jpeg",
+      "summary": "Endocrinology (Hormone & Diabetes Care)",
+      "details": [
+        "Our experienced endocrinologists in Mumbai combine advanced clinical expertise with a patient-centered approach to deliver accurate diagnosis and effective treatment. With a focus on compassionate care and clear communication, we provide personalized support for every patient’s hormonal and metabolic health needs",
+        "Dr. Nivedita Moulick is an Internal Medicine specialist in Vikhroli, Mumbai, and has an experience of 48 years in this field.",
+        "Dr. Nivedita Moulick practices at Godrej Memorial Hospital in Vikhroli, Mumbai. She completed MBBS from L.T.M.M. college, LTMGH Sion, University Of Mumbai in 1976, DNB – General Medicine from L.T.M.M. college, LTMGH Sion, University of Mumbai in 1980, and FICP from the Indian College of Physicians in 2000"
+      ],
+      "doctorIds": [
+        "dr-nivedita-moulick"
+      ]
+    },
+    {
+      "slug": "pulmonology",
+      "name": "Pulmonology (Lung Care)",
+      "image": "/media/specialities/pulmonology.jpeg",
+      "summary": "Looking for the best pulmonologist in Mumbai? Our pulmonology services focus on the diagnosis and treatment of respiratory conditions such as asthma, COPD, pneumonia, and lung infections.",
+      "details": [
+        "We use advanced diagnostic tools like pulmonary function tests and imaging to assess lung health and provide effective treatment, including medications, respiratory therapy, and lifestyle guidance.",
+        "With a focus on early diagnosis and long-term care, we help improve breathing, lung function, and overall quality of life.",
+        "Our pulmonologists combine clinical expertise with a patient-centered approach to deliver accurate diagnosis and effective respiratory care. From routine lung conditions to critical care support, we ensure personalized treatment for better respiratory health."
+      ],
+      "doctorIds": [
+        "dr-swapnil-thorave"
+      ]
+    },
+    {
+      "slug": "general-medicine",
+      "name": "General Medicine",
+      "image": "/media/specialities/general-medicine.jpeg",
+      "summary": "Looking for the best general physician in Mumbai ? Our general medicine services focus on the prevention, diagnosis, and treatment of a wide range of adult health conditions.",
+      "details": [
+        "Our experienced doctors manage fever, infections, chronic diseases, and lifestyle-related conditions , while also providing routine health check-ups and preventive care. We ensure accurate diagnosis, timely treatment, and coordinated care with specialists when needed.",
+        "With a focus on long-term health and wellness, we help you stay healthy through regular screenings and personalized medical guidance.",
+        "Our general physicians combine broad medical knowledge with a patient-centered approach to deliver effective and reliable care. Through clear communication and timely decision-making, we ensure the best outcomes for your overall health."
+      ],
+      "doctorIds": [
+        "dr-rajnikant-khokhani",
+        "dr-tushar-rane",
+        "dr-swaroop-hegde"
+      ]
+    },
+    {
+      "slug": "diabetology",
+      "name": "Diabetology (Diabetes Care)",
+      "image": "/media/specialities/diabetology.png",
+      "summary": "Looking for the best diabetes doctor in Mumbai ? We provide comprehensive care for the diagnosis and management of Type 1, Type 2, and gestational diabetes .",
+      "details": [
+        "Our approach focuses on blood sugar control, lifestyle management, and preventing complications such as heart disease, kidney issues and nerve damage. We offer personalized treatment plans, including diet guidance, exercise support and medication management.",
+        "With regular monitoring and early intervention, we help you maintain a healthy and balanced life.",
+        "Our diabetes specialists combine clinical expertise with a patient-centered approach to deliver effective and personalized care. Through proper guidance and timely treatment, we help you manage diabetes and improve your overall health."
+      ],
+      "doctorIds": [
+        "dr-kavita-rane"
+      ]
+    },
+    {
+      "slug": "dermatology",
+      "name": "Dermatology & Cosmetology",
+      "image": "/media/specialities/dermatology.avif",
+      "summary": "Dermatology & Cosmetology in Mumbai",
+      "details": [
+        "Looking for the best dermatologist in Mumbai? Our dermatology and cosmetology services focus on both medical skin care and advanced aesthetic treatments. We treat a wide range of skin conditions, including acne, eczema and skin infections, while also offering cosmetic procedures like botox, dermal fillers and laser treatments to enhance your appearance and confidence. With personalized skincare solutions and the latest techniques, we help you achieve healthy, glowing skin.",
+        "Our dermatologists combine clinical expertise with advanced aesthetic knowledge to deliver safe, effective and personalized skin care treatments. With a patient-focused approach, we ensure the highest standard of dermatology and cosmetology care in Mumbai.",
+        "Dr. Vedant Ghuse is a qualified dermatologist with an MBBS from NKPSIMS, Nagpur, and an MD in Dermatology from MGMUHS, Mumbai. He is committed to continuously enhancing his medical expertise and offers advanced treatments for a wide range of skin concerns. His special interest lies in laser medicine, and he is trained in various dermatological laser procedures under Dr. Dipak Kulkarni. Dr. Ghuse is currently associated with Rane Hospital, Chembur, where he practices as a Consultant Dermatologist, Trichologist, Venereologist, and Cosmetologist."
+      ],
+      "doctorIds": [
+        "dr-vedant-ghuse"
+      ]
+    },
+    {
+      "slug": "hematology",
+      "name": "Hematology (Blood Disorders)",
+      "image": "/media/specialities/hematology.jpg",
+      "summary": "Looking for a trusted hematologist in Mumbai ? Our hematology services focus on the diagnosis and treatment of a wide range of blood disorders.",
+      "details": [
+        "We manage conditions such as anemia, clotting disorders, blood cancers, and platelet disorders using advanced diagnostic techniques and personalized treatment plans. Our team ensures accurate evaluation and effective care for both acute and chronic blood conditions.",
+        "With a focus on early diagnosis and continuous monitoring, we aim to improve overall health and quality of life.",
+        "Our hematology specialists combine clinical expertise with a patient-centered approach to deliver precise diagnosis and effective treatment. With advanced care and personalized attention, we ensure the best outcomes for patients with blood disorders."
+      ],
+      "doctorIds": [
+        "dr-bharat-pandya"
+      ]
+    },
+    {
+      "slug": "radiology",
+      "name": "Radiology & Diagnostics",
+      "image": "/media/specialities/radiology.jpg",
+      "summary": "Looking for a reliable radiology centre in Mumbai ? Our radiology services focus on accurate and timely diagnosis using advanced imaging technology.",
+      "details": [
+        "We offer a wide range of diagnostic imaging services. We have tie-ups with various radiology centers including X-rays, ultrasound, CT scans, and MRI scans, to detect and monitor various medical conditions. Our team works closely with specialists to ensure precise reports that support effective treatment planning.",
+        "With a focus on patient comfort and safety, we provide high-quality imaging services for faster and more accurate diagnosis.",
+        "Our radiology team combines technical expertise with a detail-oriented approach to deliver accurate and reliable imaging results. With advanced technology and experienced professionals, we ensure precise diagnosis and support better clinical outcomes"
+      ],
+      "doctorIds": [
+        "dr-ashutosh-kharche",
+        "dr-nishant-aditya"
+      ]
+    },
+    {
+      "slug": "urology",
+      "name": "Urology",
+      "image": "/media/specialities/urology.jpeg",
+      "summary": "Our experienced urologists in Mumbai combine advanced clinical expertise with a patient-centered approach to deliver accurate diagnosis and effective treatment.",
+      "details": [
+        "With a focus on compassionate care, clear communication, and comprehensive management, we provide personalized support for every patient’s urological health needs.",
+        "Dr. Satyajeet P. Patnaik is a highly qualified Urologist, Andrologist, and Kidney Transplant Surgeon based in Mumbai, with specialized expertise in minimally invasive urology, male sexual health, and endourology.",
+        "He practices at multiple locations across the city, including Bandra and Colaba"
+      ],
+      "doctorIds": [
+        "dr-santosh-palkar",
+        "dr-satyajit-patnaik"
+      ]
+    },
+    {
+      "slug": "plastic-surgery-reconstructive-cosmetic-care",
+      "name": "Plastic & Reconstructive Surgery",
+      "image": "/media/specialities/plastic-surgery-reconstructive-cosmetic-care.jpeg",
+      "summary": "Plastic Surgery (Reconstructive & Cosmetic Care)",
+      "details": [
+        "Our experienced plastic surgeons in Mumbai combine advanced surgical expertise with a compassionate, patient-focused approach to deliver safe and effective care.",
+        "With attention to detail and clear communication, we provide personalized treatment tailored to each patient’s unique needs and goals.",
+        "MCh (Plastic, Cosmetic and Reconstructive surgery)"
+      ],
+      "doctorIds": [
+        "dr-priyanka-chilbule"
+      ]
+    },
+    {
+      "slug": "general-surgery",
+      "name": "General & Laparoscopic Surgery",
+      "image": "/media/specialities/general-surgery.avif",
+      "summary": "Looking for an experienced general surgeon in Mumbai? Our general surgery department provides expert care for the diagnosis and treatment of a wide range of surgical conditions.",
+      "details": [
+        "We offer advanced surgical procedures, including minimally invasive (laparoscopic) surgeries , ensuring faster recovery and better outcomes.",
+        "With a focus on safety, comfort, and personalized treatment, we ensure the highest standard of surgical care.",
+        "Our general surgeons combine strong clinical expertise with advanced surgical techniques to deliver safe and effective treatment. With a patient-centered approach, we ensure accurate diagnosis, smooth recovery, and optimal health outcomes."
+      ],
+      "doctorIds": [
+        "dr-aashik-shetty",
+        "dr-parmeshwar-talabadi",
+        "dr-debashish-das"
+      ]
+    },
+    {
+      "slug": "orthopedic",
+      "name": "Orthopedic Care",
+      "image": "/media/specialities/orthopedic.jpeg",
+      "summary": "Looking for the best orthopedic doctor in Mumbai ? Our orthopedic department specializes in the diagnosis and treatment of bone, joint, and muscle conditions.",
+      "details": [
+        "We manage a wide range of issues, including fractures, arthritis, back pain, sports injuries, and joint disorders . Our services include advanced treatments, physiotherapy support, and surgical procedures such as joint replacement and minimally invasive orthopedic surgeries .",
+        "With a focus on pain relief, mobility, and faster recovery, we help you return to an active and healthy lifestyle.",
+        "Our orthopedic specialists combine clinical expertise with advanced techniques to deliver accurate diagnosis and effective treatment. With a patient-centered approach, we ensure personalized care for improved mobility and long-term musculoskeletal health."
+      ],
+      "doctorIds": [
+        "dr-kishor-manek",
+        "dr-prajyot-jagtap"
+      ]
+    },
+    {
+      "slug": "ophthalmology",
+      "name": "Ophthalmology (Eye Care)",
+      "image": "/media/specialities/ophthalmology.avif",
+      "summary": "Looking for the best eye specialist in Mumbai ? Our ophthalmology services focus on the diagnosis, treatment, and prevention of a wide range of eye conditions.",
+      "details": [
+        "We provide comprehensive eye care, including eye exams, vision correction, cataract surgery, and laser eye treatments . Our specialists also manage conditions like glaucoma, macular degeneration, and diabetic retinopathy .",
+        "With a focus on early detection and advanced treatment, we help protect your vision and maintain long-term eye health.",
+        "Our ophthalmologists combine clinical expertise with advanced technology to deliver accurate diagnosis and effective eye care. With a patient-focused approach, we ensure personalized treatment for better vision and overall eye health."
+      ],
+      "doctorIds": [
+        "dr-nandita-rane"
+      ]
+    },
+    {
+      "slug": "ent-ear-nose-throat-care",
+      "name": "ENT (Ear, Nose & Throat Care)",
+      "image": "/media/specialities/ent-ear-nose-throat-care.jpg",
+      "summary": "Our experienced ENT specialists in Mumbai combine advanced clinical expertise with a compassionate, patient-centered approach to deliver effective diagnosis and treatment. With a focus on clear communication and comprehensive care, we provide personalized support for every patient’s ENT health needs.",
+      "details": [
+        "Dr. Nikita Iyer is an ENT/ Otorhinolaryngologist and has an experience of 4 years in this field.",
+        "She completed MBBS from Maharashtra University of Health Sciences, Nashik, in 2020 and MS – ENT from MGM Institute of Health Sciences, in 2025"
+      ],
+      "doctorIds": [
+        "dr-nikita-iyer"
+      ]
+    },
+    {
+      "slug": "psychology",
+      "name": "Clinical Psychology",
+      "image": "/media/specialities/psychology.jpg",
+      "summary": "Clinical psychology is a branch of psychology that focuses on assessing, diagnosing, and treating mental and emotional disorders. Clinical psychologists employ various therapeutic techniques to help individuals improve their mental well-being and cope with psychological challenges. They work with clients of all ages and backgrounds, providing counseling and psychotherapy in individual or group settings.",
+      "details": [
+        "Through evidence-based practices, clinical psychologists aim to enhance mental health, promote personal growth, and improve the overall quality of life for their clients.n addition to therapy, clinical psychologists may also conduct research and contribute to the advancement of psychological knowledge and treatment approaches.",
+        "Private practice, testing, and therapy. Certified NLP practitioner. REBT, CBT, etc., for therapy and counselling with excellent results.",
+        "Aptitude, Intelligence, and personality testing, counselling, remedial therapy, and behavior modification"
+      ],
+      "doctorIds": [
+        "ms-shefali-vaidya"
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "id": "facility-02",
+      "title": "Hospital Recognition — Kayakalp Award Certificate",
+      "category": "Accreditation & Quality",
+      "src": "/media/gallery/facility-02.jpg"
+    },
+    {
+      "id": "facility-03",
+      "title": "Hospital Facility & Clinical Wing — Plate 02",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-03.jpg"
+    },
+    {
+      "id": "facility-04",
+      "title": "Hospital Facility & Clinical Wing — Plate 03",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-04.jpg"
+    },
+    {
+      "id": "facility-05",
+      "title": "Hospital Facility & Clinical Wing — Plate 04",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-05.jpg"
+    },
+    {
+      "id": "facility-06",
+      "title": "Hospital Facility & Clinical Wing — Plate 05",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-06.jpg"
+    },
+    {
+      "id": "facility-07",
+      "title": "Hospital Facility & Clinical Wing — Plate 06",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-07.jpg"
+    },
+    {
+      "id": "facility-08",
+      "title": "Hospital Facility & Clinical Wing — Plate 07",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-08.jpg"
+    },
+    {
+      "id": "facility-09",
+      "title": "Hospital Facility & Clinical Wing — Plate 08",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-09.jpg"
+    },
+    {
+      "id": "facility-10",
+      "title": "Hospital Facility & Clinical Wing — Plate 09",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-10.jpg"
+    },
+    {
+      "id": "facility-11",
+      "title": "Hospital Facility & Clinical Wing — Plate 10",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-11.jpg"
+    },
+    {
+      "id": "facility-12",
+      "title": "Hospital Facility & Clinical Wing — Plate 11",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-12.jpg"
+    },
+    {
+      "id": "facility-13",
+      "title": "Hospital Facility & Clinical Wing — Plate 12",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-13.jpg"
+    },
+    {
+      "id": "facility-14",
+      "title": "Hospital Facility & Clinical Wing — Plate 13",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-14.jpg"
+    },
+    {
+      "id": "facility-15",
+      "title": "Hospital Facility & Clinical Wing — Plate 14",
+      "category": "Clinical Infrastructure",
+      "src": "/media/gallery/facility-15.jpg"
+    }
+  ],
+  "csrGalleries": [
+    {
+      "id": "police-camp",
+      "title": "Mumbai Police Health Camp",
+      "photos": [
+        "/media/csr/police-camp-01.webp",
+        "/media/csr/police-camp-02.webp",
+        "/media/csr/police-camp-03.webp",
+        "/media/csr/police-camp-04.webp",
+        "/media/csr/police-camp-05.webp",
+        "/media/csr/police-camp-06.webp"
+      ]
+    },
+    {
+      "id": "marathon",
+      "title": "Community Marathon Medical Support",
+      "photos": [
+        "/media/csr/marathon-01.webp",
+        "/media/csr/marathon-02.webp",
+        "/media/csr/marathon-03.webp",
+        "/media/csr/marathon-04.webp",
+        "/media/csr/marathon-05.webp",
+        "/media/csr/marathon-06.webp"
+      ]
+    },
+    {
+      "id": "rotary-club",
+      "title": "Rotary Club Community Drive",
+      "photos": [
+        "/media/csr/rotary-club-01.webp",
+        "/media/csr/rotary-club-02.webp",
+        "/media/csr/rotary-club-03.webp",
+        "/media/csr/rotary-club-04.webp",
+        "/media/csr/rotary-club-05.webp",
+        "/media/csr/rotary-club-06.webp"
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "slug": "every-minute-counts-how-recognizing-the-signs-of-stroke-can-save-a-life-in-our-community",
+      "title": "Every Minute Counts: How Recognizing the Signs of Stroke Can Save a Life in Our Community",
+      "date": "2026-10-24",
+      "excerpt": "In our fast-paced lives here in Mumbai, a sudden dizzy spell, a momentary stumble, or a brief difficulty finding the right words are easy to brush off as simple fatigue or stress. But when it comes to a stroke, ignoring these subtle warning signals can cost precious time. This World Stroke Day, under the global […]",
+      "sections": [
+        "In our fast-paced lives here in Mumbai, a sudden dizzy spell, a momentary stumble, or a brief difficulty finding the right words are easy to brush off as simple fatigue or stress. But when it comes to a stroke, ignoring these subtle warning signals can cost precious time. This World Stroke Day, under the global call to #ActFAST , we want to empower every household in our neighbourhoods to recognize the signs early and act without delay.",
+        "What is a Stroke and Why Should We Care?",
+        "A stroke is a sudden medical emergency that occurs when the blood supply to part of the brain is interrupted or reduced. This deprives brain tissue of the oxygen and vital nutrients it needs to function. Without oxygen, brain cells begin to fail and die very quickly.",
+        "We must care about strokes because they are deeply time-sensitive events. In a major stroke affecting a primary blood pathway, nearly two million brain cells are lost every single minute the brain goes without oxygen. Waiting to “see if it passes” or hoping symptoms will resolve on their own dramatically reduces the window for life-saving medical care, making rapid presentation to a multi-specialty emergency facility critical to preventing permanent disability or loss of life.",
+        "Whom Does It Impact?",
+        "Stroke is often misunderstood as a condition that only affects older adults. In reality, statistics show that 1 in 4 people will experience a stroke in their lifetime , and it can happen to anyone, anywhere, at any time.",
+        "While advancing age and a family history of heart disease are risk factors, strokes frequently impact individuals living with modern lifestyle stressors, uncontrolled high blood pressure, diabetes, high cholesterol, and lack of physical activity. Because a stroke can strike a parent, a colleague, or a neighbor without warning, stroke awareness is a shared community responsibility.",
+        "How Does a Stroke Happen?",
+        "Understanding the underlying mechanics of a stroke helps clarify why prevention and immediate action are so vital. There are two primary types of strokes:",
+        "Ischemic Stroke (The Most Common): This happens when a blood vessel supplying the brain becomes blocked—usually by a blood clot that forms locally or travels from another part of the body, such as the heart.",
+        "Haemorrhagic Stroke: This occurs when a weakened blood vessel in the brain bursts, causing bleeding into or around the brain. This increases pressure on brain tissue and disrupts normal blood flow.",
+        "In both instances, the result is localized brain tissue starvation, making swift medical intervention imperative.",
+        "Knowing the Frameworks: FAST vs. BE FAST",
+        "Being a stroke spotter in your family or workplace doesn’t require a medical degree; it simply requires knowing what to look out for:",
+        "The Classic FAST Test:",
+        "F – Face Drooping: What does this actually look like? When a stroke affects the areas of the brain that control facial muscles, one side of the face may suddenly lose its normal movement. If you ask the person to smile, one side of the mouth will sag or droop downward , and the eye on that side may look uneven or numb.",
+        "A – Arm Weakness: Is one arm weak or numb? Ask the person to raise both arms in front of them. Does one drift downward or feel impossible to keep up?",
+        "S – Speech Difficulty: Is their speech slurred, are they speaking gibberish, or are they completely unable to find or repeat simple words?",
+        "T – Time to Call Emergency: If you observe any of these signs, call for emergency medical help immediately.",
+        "The Extended BE FAST Framework:",
+        "To catch strokes that might present with less common symptoms, keep these additions in mind:",
+        "B – Balance: Sudden loss of balance, dizziness, coordination issues, or trouble walking.",
+        "E – Eyes: Sudden trouble seeing in one or both eyes, sudden double vision, or blurred sight.",
+        "Be the Lifeline Your Community Needs",
+        "Often, the person experiencing a stroke may not realize what is happening to them, making the bystander—a family member, a colleague, or a neighbour—the ultimate lifeline.",
+        "If you spot the signs, do not wait . Be the person who makes the call, bridges the gap, and ensures safe transit to a specialized hospital. Swift, decisive action turns fear into recovery and safeguards the futures of our loved ones.",
+        "If you or someone around you shows sudden signs of a stroke, do not delay—seek emergency medical care immediately."
+      ]
+    },
+    {
+      "slug": "beyond-the-protein-shake-why-protein-and-low-carb-choices-protect-your-strength",
+      "title": "Beyond the Protein Shake: Why Protein and Low-Carb Choices Protect Your Strength",
+      "date": "2026-10-03",
+      "excerpt": "When the conversation turns to keeping our bodies strong as we get older, protein almost always steals the spotlight. Most general health advice focuses entirely on hitting a specific daily number on a calorie tracker. But simply counting grams is only part of the story. To truly protect your strength and vitality, you have to […]",
+      "sections": [
+        "When the conversation turns to keeping our bodies strong as we get older, protein almost always steals the spotlight. Most general health advice focuses entirely on hitting a specific daily number on a calorie tracker. But simply counting grams is only part of the story.",
+        "To truly protect your strength and vitality, you have to look at the bigger picture: why protein is the absolute anchor of our physical health, how combining it with a lower-carbohydrate approach transforms your metabolism, and how your body breaks down, absorbs, and actually puts that nutrition to work.",
+        "Why We Focus So Heavily on Protein",
+        "From a medical standpoint, dietary protein supplies the essential building blocks—known as amino acids—that our bodies cannot manufacture on their own. These elements are vital for repairing tissues, keeping our immune systems robust, and maintaining everyday physical energy.",
+        "Finding Your Right Target: Standard nutrition guidelines often miss the mark for aging adults. Because the body’s natural muscle-building signals slow down over time, healthcare providers typically recommend aiming higher: 1.2 to 1.5 grams of protein per kilogram of body weight each day .",
+        "The Power of Leucine: Science points to a specific amino acid called Leucine as the master switch that turns on muscle repair. Getting roughly 25 to 35 grams of high-quality protein per meal ensures your body gets enough leucine to flip that switch.",
+        "Complete Proteins: Foods like eggs, dairy, poultry, fish, and well-paired plant options deliver all nine essential amino acids, giving your system a dependable, steady supply of raw materials to fight off muscle wasting.",
+        "The Power of Pairing Protein with a Low-Carb Strategy",
+        "While protein builds and preserves muscle, what you don’t eat matters just as much for long-term health. Shifting toward a lower-carbohydrate approach offers profound benefits for aging bodies:",
+        "Stabilizing Blood Sugar and Insulin: Diets heavy in refined carbohydrates and sugars cause sharp spikes in blood glucose, which forces the pancreas to pump out excess insulin. Over time, high insulin promotes fat storage—particularly dangerous visceral fat—and accelerates muscle loss (a condition known as sarcopenic obesity). Lowering carb intake keeps blood sugar steady and protects metabolic health.",
+        "Reducing Internal Inflammation: Excess simple carbohydrates and sugars can feed unfavorable gut bacteria and promote low-grade, chronic systemic inflammation. A low-carb approach rich in healthy fats and proteins helps cool that internal “fire,” creating a healing environment where muscles can repair themselves more efficiently.",
+        "Enhancing Fat Burning: When you reduce dietary carbohydrates, your body becomes much more efficient at burning stored body fat for everyday fuel while preserving precious lean muscle tissue.",
+        "The Whole-Body View: Why Digestion Matters",
+        "A truly effective nutrition strategy goes beyond the plate and asks a vital question: If you eat a 30-gram chicken breast, is your body actually absorbing and utilizing it? Eating well won’t help if roadblocks in your digestive tract get in the way.",
+        "Gastric Acidity and Breakdown: As the years pass, our stomachs naturally produce less digestive acid. We need adequate stomach acid to properly break down protein into usable pieces. Without it, protein isn’t processed efficiently, which can lead to sluggish digestion and missed nourishment.",
+        "Gut Comfort and Calm: A smooth-running digestive tract influences your entire well-being. When the gut is irritated, it can spark low-level physical stress throughout the body, quietly working against your muscle-maintenance goals. Keeping your digestion calm helps support a steady state of body repair.",
+        "The Supporting Cast: Protein cannot build muscle all by itself. Your body relies on supporting vitamins and minerals—such as Vitamin D, B-vitamins, and magnesium —to successfully turn dietary protein into strong, active muscle fibers.",
+        "Practical Steps for Your Daily Routine",
+        "Combining a protein-focused, lower-carbohydrate routine with good digestive care creates a simple, effective blueprint for staying strong:",
+        "Be Kind to Your Digestion: If you frequently feel heavy or bloated after a heavy meal, try eating more slowly, staying well-hydrated, and choosing foods that feel gentle on your stomach.",
+        "Spread Protein Across the Day: Instead of having a light breakfast and a massive dinner, try distributing your protein evenly across your meals. This provides your muscles with consistent signals to stay active and strong from morning to night.",
+        "Swap Empty Carbs for Nutrient Density: Focus on wholesome, protein-rich choices paired with colorful, fiber-rich vegetables and healthy fats to care for your metabolism, manage blood sugar, and protect your muscles all at once.",
+        "What favorite protein-rich foods or meal routines do you usually rely on to keep your energy up throughout the day?"
+      ]
+    },
+    {
+      "slug": "the-silent-muscle-thief-what-sarcopenia-is-and-why-a-bathroom-scale-can-hide-it",
+      "title": "The Silent Muscle Thief: What Sarcopenia Is and Why a Bathroom Scale Can Hide It",
+      "date": "2026-09-16",
+      "excerpt": "As we age, we often anticipate changes like greying hair or minor forgetfulness. However, there is a silent, progressive condition happening beneath the surface that deserves far more medical attention: Sarcopenia, the gradual, age-related loss of skeletal muscle mass, strength, and physical function. The Hidden Danger on the Scale Many adults assume they are in […]",
+      "sections": [
+        "As we age, we often anticipate changes like greying hair or minor forgetfulness. However, there is a silent, progressive condition happening beneath the surface that deserves far more medical attention: Sarcopenia , the gradual, age-related loss of skeletal muscle mass, strength, and physical function .",
+        "The Hidden Danger on the Scale",
+        "Many adults assume they are in the clear if their weight remains stable over the years. However, a standard bathroom scale can hide a dangerous reality. When healthy muscle tissue is gradually lost and replaced by body fat, your weight stays exactly the same. This condition is known as sarcopenic obesity . It masks the underlying muscle decay, leaving individuals unaware that their physical foundation is slipping away.",
+        "Why Does It Happen?",
+        "Sarcopenia is a complex condition driven by aging, lifestyle choices, and chronic diseases. As a physician, I look closely at two major underlying biological issues:",
+        "Anabolic Resistance (The “Closed Door”): In our youth, eating protein easily signals our body to build muscle. As we grow older, the body experiences anabolic resistance , meaning the doors to our muscle cells get jammed shut. It becomes much harder to turn dietary nutrients into strong muscle fibers. This is accelerated by natural age-related declines in building hormones like testosterone, growth hormone, and DHEA.",
+        "Chronic Inflammation (The “Silent Fire”): Aging and chronic medical conditions can trap the body in a state of low-grade, constant stress. This internal, silent fire releases inflammatory chemicals that actively break down healthy muscle tissue faster than your body can rebuild it.",
+        "This muscle drain is heavily accelerated by common conditions like Type 2 Diabetes (which stops muscles from absorbing nutrients), Cardiovascular Disease (which restricts vital oxygen supply), and Chronic Heart, Kidney, or Liver Failure (which forces the body to burn its own muscle for survival energy).",
+        "The Serious Side Effects",
+        "Muscles are your body’s primary metabolic organ. Leaving sarcopenia unaddressed leads to severe health consequences:",
+        "Falls and Fractures: Weakened legs and poor coordination compromise balance, drastically increasing the risk of dangerous falls.",
+        "Loss of Independence: Basic daily movements—like climbing stairs, holding groceries, or getting out of a low chair—become monumental struggles.",
+        "Metabolic and Immune Decline: Less muscle reduces your body’s ability to manage blood sugar, increasing the risk of Type 2 Diabetes. Furthermore, muscles store critical amino acids needed by your immune system; losing them prolongs recovery times during hospital stays.",
+        "The Complete Medical Strategy to Fight Back",
+        "Reversing muscle loss requires a proactive approach targeting the root cellular mechanisms:",
+        "Overcome Anabolic Resistance: Consume 1.2 to 1.5 grams of protein per kilogram of body weight daily . Aim for 25–35 grams of high-quality protein per meal, prioritizing sources rich in Leucine (like eggs, poultry, fish, and dairy) to act as a master key to unlock muscle growth.",
+        "Enhance Absorption: Support digestive health to ensure your body efficiently breaks down and absorbs proteins, Vitamin B12, and magnesium.",
+        "Cool the Inflammation: Incorporate a nutrient-dense diet rich in anti-inflammatory Omega-3 fatty acids (from fatty fish) and prioritize 7 to 8 hours of deep sleep to let muscle tissue repair.",
+        "Micronutrient Support: Maintain optimal Vitamin D levels to protect fast-twitch muscle fibers, which are essential for balance and preventing sudden falls.",
+        "Progressive Resistance Training (PRT): Exercise is medicine. Commit to lifting weights, using resistance bands, or doing bodyweight exercises (like squats) 2 to 3 times a week to keep your nervous system wired to your muscles.",
+        "Reclaiming Your Health and Vitality",
+        "Muscle wasting does not have to be an inevitable part of growing older. If you or a loved one are noticing a slower walking speed, a loss of stamina, or general weakness, taking early, proactive steps is key. By understanding the underlying changes in your body and actively adjusting your daily nutrition, movement, and sleep habits, you can effectively preserve your strength, protect your metabolic health, and maintain your physical autonomy for years to come.",
+        "Education is the first step toward prevention. We encourage you to share this guide with friends, family, and loved ones to help spread awareness about the hidden signs of muscle loss and empower our community to live stronger, healthier, and more independent lives."
+      ]
+    },
+    {
+      "slug": "understanding-stress-the-silent-impact-on-your-health-and-navigating-mumbais-fast-lane",
+      "title": "Understanding Stress: The Silent Impact on Your Health and Navigating Mumbai’s Fast Lane",
+      "date": "2026-08-27",
+      "excerpt": "In the hustle of modern life, “I’m so stressed” has become a casual daily phrase. However, stress is far more than a fleeting feeling. It is a physiological response that, if left unmanaged, can deeply impact long-term physical and emotional health. Whether navigating a career or keeping up with the relentless pace of Mumbai, understanding […]",
+      "sections": [
+        "In the hustle of modern life, “I’m so stressed” has become a casual daily phrase. However, stress is far more than a fleeting feeling. It is a physiological response that, if left unmanaged, can deeply impact long-term physical and emotional health. Whether navigating a career or keeping up with the relentless pace of Mumbai, understanding stress is the first step toward reclaiming well-being.",
+        "What is Stress & How to Recognize It?",
+        "Stress is the body’s natural reaction to a challenge or demand. When facing a perceived threat—like a looming deadline—the brain triggers a “fight-or-flight” response, releasing hormones like adrenaline and cortisol . This surges heart rate and blood pressure to handle short-term emergencies. The real danger arises when the trigger persists, turning into harmful chronic stress .",
+        "Because stress builds up gradually, its warning signs often manifest across four distinct areas:",
+        "• Physical : Frequent headaches, neck/shoulder tension, chronic fatigue, or stomach upsets. • Emotional & Behavioral : Increased irritability, mood swings, insomnia, or relying heavily on caffeine. • Cognitive : Racing thoughts, constant worrying, and difficulty concentrating.",
+        "How Does Stress Impact Our Health?",
+        "Remaining in a constant state of high alert takes a severe toll on major bodily systems:",
+        "• Cardiovascular : Prolonged cortisol exposure raises blood pressure, increasing the risk of hypertension, heart attacks, and stroke. • Metabolic & Immune : It alters glucose metabolism—leading to abdominal weight gain—and suppresses the immune system, making you vulnerable to infections. • Digestive & Mental : Stress worsens acid reflux, IBS, and stands as a primary catalyst for clinical anxiety and depression.",
+        "The Mumbai Factor: Stress in the Mega-City",
+        "While universal factors like workplace pressure and financial strain affect everyone, residents of Mumbai face unique daily micro-stressors that keep the nervous system on edge:",
+        "• The Local Train Grind : Navigating Mumbai’s lifeline is physically draining. Commuters face intense peak-hour rushes on the Western Line , stifling crowd density on the Central Line , and frequent transit bottlenecks on the Harbour Line . • Metro & Road Bottlenecks : While the expanding Metro network offers air-conditioned relief, the strain of multi-line transfers and navigating congested roads is relentless. • Bad Roads & Road Rage : Negotiating unexpected potholes, sudden diversions, and endless bumper-to-bumper gridlocks turns daily driving into a psychological battlefield. This persistent frustration frequently boils over into hostile road rage , spiking acute stress levels before the workday even begins. • Urban Pressures : High population density, limited green spaces, and a competitive “always-on” work culture leave very little room for relaxation.",
+        "Prevention and Management",
+        "While you cannot always change your environment, you can alter how your body responds to it:",
+        "1. Prioritize Movement & Nutrition : Just 30 minutes of daily exercise lowers stress hormones, while balanced meals prevent the blood sugar crashes that fuel anxiety. 2. Practice Mindful Pauses : Utilize simple deep-breathing exercises during your train, metro, or road commute to instantly calm your nervous system. 3. Set Clear Boundaries : Disconnect from digital work screens an hour before bed and learn to say no when your schedule is full.",
+        "Conclusion",
+        "Ultimately, while stress is an inevitable byproduct of a fast-paced ecosystem like Mumbai, recognizing your personal warning signs, protecting your cardiovascular and mental health from its physical impacts, and actively practicing mindful pacing can help you thrive amidst the city’s momentum without compromising your well-being.",
+        "If you have any questions or feedback, feel free to leave a comment below. We would be happy to continue the discussion."
+      ]
+    },
+    {
+      "slug": "the-100000-beats-promise",
+      "title": "The 100,000 beats promise",
+      "date": "2026-08-27",
+      "excerpt": "What Your Heart Does for You Every Day When was the last time you serviced your car or charged your phone before the battery ran out? We take care of the things that keep our lives moving—but often overlook the most important one: our heart. Your heart beats around 100,000 times every day without rest. […]",
+      "sections": [
+        "What Your Heart Does for You Every Day",
+        "When was the last time you serviced your car or charged your phone before the battery ran out? We take care of the things that keep our lives moving—but often overlook the most important one: our heart.",
+        "Your heart beats around 100,000 times every day without rest. Whether you’re sleeping, working, commuting, or spending time with loved ones, it works continuously to keep you alive. Because it’s so reliable, it’s easy to assume it always will be. But like any hardworking engine, your heart needs care.",
+        "The Incredible Engine Inside You",
+        "The heart is far more than a simple pump. It is one of the body’s most efficient organs, beating over 2.5 billion times in an average lifetime. Every day, it circulates about 7,500 litres of blood , delivering oxygen and nutrients to every organ while removing waste. It even has its own electrical system that keeps it beating in a steady rhythm.",
+        "When your heart functions well, your entire body benefits.",
+        "The Hidden Cost of the Mumbai Hustle",
+        "Life in Mumbai often means rushing for trains, sitting in traffic, managing work stress, eating quick meals, and spending long hours at a desk. While these habits may seem routine, over time they can increase the risk of high blood pressure, diabetes, high cholesterol, and heart disease.",
+        "The challenge is that heart disease often develops silently. High blood pressure and blocked arteries may not cause symptoms until they become serious. Fatigue, breathlessness while climbing stairs, or recurring chest discomfort are often dismissed as signs of a busy lifestyle, when they may be early warning signals.",
+        "Why Prevention Matters",
+        "For many people, the first sign of heart disease is a medical emergency such as a heart attack. However, many heart conditions can be detected early through preventive screening.",
+        "An annual heart check-up can identify potential problems before they become life-threatening. Depending on your age and risk factors, it may include an ECG, 2D echocardiography, blood pressure assessment, and blood sugar and cholesterol testing.",
+        "Investing just one hour in preventive screening today could help you avoid serious complications tomorrow.",
+        "Make Your Heart a Priority",
+        "Your heart keeps its promise every day, beating about 100,000 times without asking for anything in return. It deserves the same care and attention you give to every other valuable investment in your life.",
+        "At Rane Hospital Pvt. Ltd. (The Mumbai Heart Clinic, Chembur), our team is committed to helping Mumbaikars protect their heart health through preventive screening, advanced diagnostics, and expert cardiac care. Led by Dr. Sandip Rane , our NABH-compliant facility provides comprehensive heart care under one roof.",
+        "Don’t wait for symptoms to appear. Schedule your annual heart screening today and take a proactive step toward protecting your health. Your future self—and your family—will thank you."
+      ]
+    }
+  ],
+  "contacts": {
+    "hospitalName": "Rane Hospital Pvt. Ltd.",
+    "tagline": "Multi-Speciality Hospital & Research Center Mumbai",
+    "established": 1987,
+    "yearsLegacy": "40+",
+    "hours": "Open 24 Hours (24×7 Emergency & Cardiac Care)",
+    "address": {
+      "line1": "37, Pestom Sagar Road Number 2",
+      "line2": "Pestom Sagar Colony, Chembur West",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": "400089",
+      "country": "India",
+      "formatted": "37, Pestom Sagar Road Number 2, Chembur West, Mumbai, Maharashtra 400089"
+    },
+    "phones": {
+      "emergency": "+91 93247 30004",
+      "emergencyTel": "tel:+919324730004",
+      "appointment": "+91 85919 95446",
+      "appointmentTel": "tel:+918591995446",
+      "landline": "022-35130080 / 81 / 82 / 83",
+      "landlineTel": "tel:02235130080",
+      "whatsappUrl": "https://api.whatsapp.com/send?phone=918591995446"
+    },
+    "emails": {
+      "primary": "info@ranehospital.com",
+      "secondary": "sandiprane1@gmail.com"
+    },
+    "coordinates": {
+      "lat": 19.069721,
+      "lon": 72.903713,
+      "mapConfidencePct": 99.5
+    },
+    "maps": {
+      "embedUrl": "https://maps.google.com/maps?q=Rane%20Hospital%20%26%20Mumbai%20Heart%20Clinic&t=m&z=13&output=embed&iwloc=near",
+      "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=19.069721,72.903713",
+      "openStreetMapUrl": "https://www.openstreetmap.org/?mlat=19.069721&mlon=72.903713#map=18/19.069721/72.903713"
+    },
+    "portals": {
+      "driefcaseUrl": "https://appointments.driefcase.com/1c102",
+      "driefcaseLabel": "Book Instant Slot via Driefcase Portal",
+      "officialWebsite": "https://ranehospital.com/"
+    },
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rane-multi-speciality-hospital",
+      "facebook": "https://www.facebook.com/people/Rane-Hospital-Multispeciality/100076122800279/?mibextid=ZbWKwL",
+      "instagram": "https://www.instagram.com/ranehospitalpvtltd/",
+      "youtube": "https://www.youtube.com/@kardiac2474"
+    }
+  },
+  "about": {
+    "headline": "Working since 1987, Rane Hospital is a trusted name in Mumbai's healthcare landscape.",
+    "summary": "A trusted multi-speciality hospital in Chembur, Mumbai, with over 40 years of excellence in healthcare and research. We are dedicated to delivering high-quality patient care with compassion, precision, and advanced medical technology.",
+    "secondary": "Equipped with state-of-the-art facilities, our experienced team has successfully treated thousands of patients, ensuring better outcomes and improved quality of life.",
+    "pillars": [
+      "Comprehensive Medical Services",
+      "Highly Skilled Healthcare Professionals",
+      "Advanced Technology and Facilities",
+      "Emergency and Critical Care",
+      "Patient-Centered Approach",
+      "Commitment to Quality and Safety"
+    ],
+    "strengths": [
+      "High success rate in advanced interventions",
+      "Exceptional quality of care and medical services",
+      "Strong focus on patient satisfaction",
+      "Dedicated and compassionate healthcare staff",
+      "Strict infection control and safety protocols",
+      "Positive patient experiences and outcomes"
+    ],
+    "chairman": {
+      "name": "Dr. Sandip Rane",
+      "credentials": "MBBS, MD (Med), DM Cardiology — Interventional Cardiologist",
+      "message": "We are committed to delivering excellence in healthcare by providing high-quality medical services at an affordable cost. We strive to make advanced, compassionate care accessible to every individual, ensuring better health outcomes for the community."
+    },
+    "middayArticle": {
+      "publication": "Mid-Day Feature",
+      "title": "Rane Hospital Pvt. Ltd.: Dr. Sandip Rane's Four Decades of Dedication to Cardiac Care and Community Service",
+      "excerpt": "For more than four decades, Dr. Sandip Rane, an experienced interventional cardiologist, has dedicated his life to advancing cardiac care while also working toward the betterment of society. Through Rane Hospital Pvt. Ltd., he has built a healthcare institution focused on high-quality medical treatment, compassionate patient care, and community responsibility.",
+      "image": "/media/brand/midday-article.webp",
+      "url": "https://www.mid-day.com/buzz/article/rane-hospital-pvt-ltd-dr-sandip-rane-s-four-decades-of-dedication-to-cardiac-care-and-community-service-9469"
+    }
+  },
+  "certificates": [
+    {
+      "id": "nabh-cert",
+      "title": "National Accreditation Board for Hospitals & Healthcare Providers (NABH)",
+      "subtitle": "Pre-Accreditation Entry Level Certificate · No. PEH-2019-0962",
+      "description": "Official NABH Small Healthcare Organization accreditation certifying standardized clinical protocols, infection control, and patient safety at Rane Hospital.",
+      "image": "/media/certificates/nabh-certificate.jpg"
+    },
+    {
+      "id": "nabh-seal",
+      "title": "NABH Entry-Level Hospital Mark",
+      "subtitle": "Quality Council of India Recognition",
+      "description": "Accredited hospital mark displayed across Rane Hospital clinical departments and diagnostic pathways.",
+      "image": "/media/certificates/nabh-logo.png"
+    },
+    {
+      "id": "kayakalp-cert",
+      "title": "Kayakalp Quality & Cleanliness Certificate",
+      "subtitle": "Ref. KAYAKALP/QCI/2019/0412",
+      "description": "Recognized under the Kayakalp Cleanliness, Hygiene & Infection Control quality assessment framework by QCI.",
+      "image": "/media/certificates/kayakalp-certificate.jpg"
+    }
+  ],
+  "research": {
+    "title": "Advancing Healthcare Through Research",
+    "overview": "At Rane Hospital, we are committed to advancing medical science through innovation and research. Our Rane Ethics Committee is licensed to conduct and promote ethical research in the fields of medicine and surgery, contributing to improved patient care and better health outcomes.",
+    "focus": "We focus on developing new strategies, technologies, and treatment approaches that enhance the quality of healthcare and benefit the community.",
+    "committee": "Rane Ethics Committee",
+    "projects": [
+      {
+        "title": "Laser Technology in Valve Repair",
+        "tag": "Original Research Work",
+        "description": "Investigating precision laser-assisted interventional approaches for cardiac valve repair protocols."
+      },
+      {
+        "title": "Clinical Trials Collaboration",
+        "tag": "Pharma & Clinical Research",
+        "description": "Active participation in ethics-approved clinical trials with leading pharmaceutical partners under Rane Ethics Committee supervision."
+      },
+      {
+        "title": "Incidence of Diabetes in Rural Populations",
+        "tag": "Community Epidemiology",
+        "description": "Population screening and metabolic risk assessment studying diabetes prevalence and preventive intervention across rural cohorts."
+      }
+    ],
+    "images": [
+      {
+        "id": "research-1",
+        "caption": "Rane Ethics Committee & Clinical Research Documentation — Plate 01",
+        "src": "/media/research/research-1.jpg"
+      },
+      {
+        "id": "research-2",
+        "caption": "Clinical Investigation & Research Program — Plate 02",
+        "src": "/media/research/research-2.jpg"
+      }
+    ]
+  },
+  "csrInfo": {
+    "title": "Corporate Social Responsibility (CSR)",
+    "overview": "At Rane Hospital, we are committed to giving back to the community through meaningful CSR initiatives in healthcare. Our efforts focus on promoting preventive healthcare, awareness programs, and accessible medical services for underserved communities.",
+    "initiatives": [
+      {
+        "id": "guru-vidya",
+        "title": "Guru Vidya",
+        "subtitle": "Doctor-to-Doctor Knowledge Sharing Series",
+        "paragraphs": [
+          "Led by Dr. Sandip Rane, Guru Vidya brings practical case-based cardiology education — covering acute myocardial infarction, systolic heart failure, and refractory hypertension — directly to practicing physicians and clinicians."
+        ],
+        "videoIds": [
+          "Gf8fUsF3JrY",
+          "-NvMBuhsbUo",
+          "nD82cv_Dbiw"
+        ]
+      },
+      {
+        "id": "golden-wings",
+        "title": "Golden Wings Association",
+        "subtitle": "Active Aging, Dignity & Senior Wellness Community",
+        "paragraphs": [
+          "Golden Wings Association is a dedicated senior citizens association committed to enhancing the quality of life, dignity, and well-being of elderly individuals through meaningful community engagement and support.",
+          "Through health awareness programs, recreational activities, cultural events, motivational sessions, wellness initiatives, and social gatherings, Golden Wings Association promotes physical, emotional, and social well-being among seniors.",
+          "Driven by compassion and service, Golden Wings Association continues to be a trusted platform that celebrates the wisdom, experience, and valuable contributions of senior citizens to society."
+        ],
+        "videoIds": [
+          "xblTYyb3gcA"
+        ]
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "id": "tini-agrey",
+      "name": "Tini Agrey",
+      "location": "Pune",
+      "quote": "Rane Hospital provides prompt care, with experienced doctors and polite, helpful staff, making patients feel safe and comfortable.",
+      "department": "Patient Care"
+    },
+    {
+      "id": "avinash-kanive",
+      "name": "Avinash Kanive",
+      "location": "Viman Nagar",
+      "quote": "Went for a checkup, and the staff and doctors were friendly and professional. Everything was smooth, and the experience was very good.",
+      "department": "Health Checkup"
+    },
+    {
+      "id": "hemlata-shete",
+      "name": "Hemlata Shete",
+      "location": "Mumbai",
+      "quote": "Dr Rane and the team are very supportive, including the ICU staff. The care was well-coordinated and the overall experience was very positive.",
+      "department": "Cardiac & ICU Care"
+    }
+  ],
+  "videos": [
+    {
+      "id": "cZ9u-purarU",
+      "title": "Our Hospital — Mumbai Heart Clinic Assoc. Rane Hospital Pvt. Ltd.",
+      "category": "Hospital Tour",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/cZ9u-purarU/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/cZ9u-purarU?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=cZ9u-purarU"
+    },
+    {
+      "id": "ieudPZzCcdo",
+      "title": "Dr. Sandip Rane — Healing Hearts for Decades",
+      "category": "Hospital & Doctors",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/ieudPZzCcdo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/ieudPZzCcdo?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/ieudPZzCcdo"
+    },
+    {
+      "id": "59h083oFW1s",
+      "title": "Cathlab at Rane Hospital | Advanced Diagnostic Imaging",
+      "category": "Facilities",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/59h083oFW1s/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/59h083oFW1s?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/59h083oFW1s"
+    },
+    {
+      "id": "0wP-gTmW7No",
+      "title": "Operation Theatre at Rane Hospital | Care, Precision & Expertise",
+      "category": "Facilities",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/0wP-gTmW7No/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/0wP-gTmW7No?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/0wP-gTmW7No"
+    },
+    {
+      "id": "wlubQjNnFEw",
+      "title": "Rehabilitation at Rane Hospital | Supporting Every Step of Recovery",
+      "category": "Rehab & Wellness",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/wlubQjNnFEw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/wlubQjNnFEw?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/wlubQjNnFEw"
+    },
+    {
+      "id": "sqsS5E6-Ckw",
+      "title": "Dermatology at Rane Hospital | Comprehensive Skin Care",
+      "category": "Specialities",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/sqsS5E6-Ckw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/sqsS5E6-Ckw?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/sqsS5E6-Ckw"
+    },
+    {
+      "id": "MMDyeBqWIqE",
+      "title": "Ophthalmology at Rane Hospital | Care for Your Vision",
+      "category": "Specialities",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/MMDyeBqWIqE/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/MMDyeBqWIqE?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/MMDyeBqWIqE"
+    },
+    {
+      "id": "BEpNtHwdYLo",
+      "title": "Miracle After Open Heart! Survivor of Rare Left Atrial Myxoma",
+      "category": "Patient Stories",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/BEpNtHwdYLo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/BEpNtHwdYLo?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=BEpNtHwdYLo"
+    },
+    {
+      "id": "4jAiW767_E8",
+      "title": "Healing Happens Here! Satisfied Patient Shares Hospital Experience",
+      "category": "Patient Stories",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/4jAiW767_E8/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/4jAiW767_E8?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/4jAiW767_E8"
+    },
+    {
+      "id": "EChV2PAEG18",
+      "title": "Patient Feedback on Care, Services & Facilities at Rane Hospital",
+      "category": "Patient Stories",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/EChV2PAEG18/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/EChV2PAEG18?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/EChV2PAEG18"
+    },
+    {
+      "id": "Uiz222yFhrE",
+      "title": "Seeing Our Patients Recover with Confidence and Comfort",
+      "category": "Patient Stories",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/Uiz222yFhrE/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Uiz222yFhrE?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/Uiz222yFhrE"
+    },
+    {
+      "id": "UlTAUh5h5Jo",
+      "title": "Trusted Care in a Critical Moment | Patient Testimonial",
+      "category": "Patient Stories",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/UlTAUh5h5Jo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/UlTAUh5h5Jo?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/UlTAUh5h5Jo"
+    },
+    {
+      "id": "_itoscvSPsQ",
+      "title": "Patient Experience & Recovery Story at Rane Hospital",
+      "category": "Patient Stories",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/_itoscvSPsQ/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/_itoscvSPsQ?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/_itoscvSPsQ"
+    },
+    {
+      "id": "Ll6eeLWBw90",
+      "title": "Confidence Patients Place in Our Medical Team",
+      "category": "Patient Stories",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/Ll6eeLWBw90/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Ll6eeLWBw90?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/Ll6eeLWBw90"
+    },
+    {
+      "id": "2bbZkFyeu20",
+      "title": "Wonderful Words from Our Patients — Recovery Story I",
+      "category": "Patient Stories",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/2bbZkFyeu20/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/2bbZkFyeu20?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=2bbZkFyeu20"
+    },
+    {
+      "id": "8I-fFCzuPFs",
+      "title": "Wonderful Words from Our Patients — Recovery Story II",
+      "category": "Patient Stories",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/8I-fFCzuPFs/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/8I-fFCzuPFs?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=8I-fFCzuPFs"
+    },
+    {
+      "id": "q2SFGut3qeI",
+      "title": "Cardiac Rehabilitation & Therapeutic Yoga",
+      "category": "Rehab & Wellness",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/q2SFGut3qeI/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/q2SFGut3qeI?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=q2SFGut3qeI"
+    },
+    {
+      "id": "r1U5Kyyu2CY",
+      "title": "Breathing Control Exercise — Cardiac & Pulmonary Rehab",
+      "category": "Rehab & Wellness",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/r1U5Kyyu2CY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/r1U5Kyyu2CY?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=r1U5Kyyu2CY"
+    },
+    {
+      "id": "BzL77lNzX18",
+      "title": "Segmental Breathing Guided Recovery",
+      "category": "Rehab & Wellness",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/BzL77lNzX18/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/BzL77lNzX18?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=BzL77lNzX18"
+    },
+    {
+      "id": "JxyrmEFzTaA",
+      "title": "International Yoga Day at Rane Hospital",
+      "category": "Rehab & Wellness",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/JxyrmEFzTaA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/JxyrmEFzTaA?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=JxyrmEFzTaA"
+    },
+    {
+      "id": "bvyfODAFm3A",
+      "title": "Online Post-COVID Rehabilitation Guidance",
+      "category": "Rehab & Wellness",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/bvyfODAFm3A/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/bvyfODAFm3A?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=bvyfODAFm3A"
+    },
+    {
+      "id": "lSn7-stvmsc",
+      "title": "Cardiac Rehabilitation Program Overview",
+      "category": "Rehab & Wellness",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/lSn7-stvmsc/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/lSn7-stvmsc?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=lSn7-stvmsc"
+    },
+    {
+      "id": "AL_jnTywLQ0",
+      "title": "Understanding & Managing Hypertension",
+      "category": "Patient Education",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/AL_jnTywLQ0/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/AL_jnTywLQ0?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=AL_jnTywLQ0"
+    },
+    {
+      "id": "ntozXTu3Oeg",
+      "title": "Resistant Hypertension: Why Blood Pressure Resists Treatment",
+      "category": "Patient Education",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/ntozXTu3Oeg/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/ntozXTu3Oeg?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=ntozXTu3Oeg"
+    },
+    {
+      "id": "Wc-MmbE0G-0",
+      "title": "Migraine vs Headache: Differences & Clinical Treatment",
+      "category": "Patient Education",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/Wc-MmbE0G-0/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Wc-MmbE0G-0?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=Wc-MmbE0G-0"
+    },
+    {
+      "id": "UsSxPzuOSjY",
+      "title": "Treatment of Trauma & Accident Emergencies | Rane Hospital",
+      "category": "Emergency Care",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/UsSxPzuOSjY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/UsSxPzuOSjY?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=UsSxPzuOSjY"
+    },
+    {
+      "id": "Gf8fUsF3JrY",
+      "title": "Guru Vidya: Systolic Heart Failure | Dr. Sandip Rane",
+      "category": "CSR & Education",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/Gf8fUsF3JrY/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/Gf8fUsF3JrY?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=Gf8fUsF3JrY"
+    },
+    {
+      "id": "-NvMBuhsbUo",
+      "title": "Guru Vidya: Systolic Hypertension | Dr. Sandip Rane",
+      "category": "CSR & Education",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/-NvMBuhsbUo/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/-NvMBuhsbUo?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=-NvMBuhsbUo"
+    },
+    {
+      "id": "nD82cv_Dbiw",
+      "title": "Guru Vidya: Acute Myocardial Infarction | Dr. Sandip Rane",
+      "category": "CSR & Education",
+      "isShort": false,
+      "thumbnail": "https://i.ytimg.com/vi/nD82cv_Dbiw/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/nD82cv_Dbiw?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/watch?v=nD82cv_Dbiw"
+    },
+    {
+      "id": "xblTYyb3gcA",
+      "title": "Golden Wings Association — Celebrating Active Aging & Wellness",
+      "category": "CSR & Education",
+      "isShort": true,
+      "thumbnail": "https://i.ytimg.com/vi/xblTYyb3gcA/hqdefault.jpg",
+      "embedUrl": "https://www.youtube.com/embed/xblTYyb3gcA?autoplay=1&rel=0",
+      "watchUrl": "https://www.youtube.com/shorts/xblTYyb3gcA"
+    }
+  ]
+}
