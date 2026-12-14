@@ -1,0 +1,312 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --rh-botanical: #2d662c;
+  --rh-leaf: #418339;
+  --rh-pine: #1b3b1e;
+  --rh-sprout: #a9cd45;
+  --rh-cobalt: #124da5;
+  --rh-crimson: #c81d25;
+  --rh-sage-wash: #eef4e7;
+  --rh-sage-mist: #e1ead6;
+  --rh-sage-border: #c5d4b5;
+  --rh-paper: #f9faf5;
+  --rh-ink: #121814;
+  --rh-slate: #465349;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  background-color: var(--rh-paper);
+  color: var(--rh-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 60;
+  background-color: var(--rh-pine);
+  color: var(--rh-paper);
+  padding: 0.65rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 1px solid var(--rh-sprout);
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+/* Blend white square perimeter of 01_facebook_profile.jpg seamlessly onto botanical paper */
+.logo-blend {
+  mix-blend-mode: multiply;
+}
+
+/* Crisp tactile offset frame (solid architectural shadow, zero blur, zero gradient) */
+.editorial-frame {
+  box-shadow: 8px 8px 0 0 var(--rh-sprout);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-frame:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 11px 11px 0 0 var(--rh-sprout);
+}
+
+.editorial-frame:active {
+  transform: translate(3px, 3px);
+  box-shadow: 3px 3px 0 0 var(--rh-sprout);
+}
+
+.von-restorff-frame {
+  box-shadow: 10px 10px 0 0 var(--rh-sprout);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.von-restorff-frame:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 13px 13px 0 0 var(--rh-sprout);
+}
+
+@media (max-width: 640px) {
+  .editorial-frame {
+    box-shadow: 5px 5px 0 0 var(--rh-sprout);
+  }
+  .von-restorff-frame {
+    box-shadow: 6px 6px 0 0 var(--rh-sprout);
+  }
+}
+
+/* Origin-aware nav link underline (transform-origin updated dynamically via data-origin) */
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--rh-botanical);
+  transform: scaleX(0);
+  transform-origin: var(--origin-x, 0%) center;
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.nav-link.is-active {
+  color: var(--rh-botanical);
+  font-weight: 600;
+}
+
+/* Origin-aware tactile ripple (solid opacity ring, zero gradients) */
+@keyframes originRippleExpand {
+  0% {
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0.34;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0;
+  }
+}
+
+.origin-ripple {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  animation: originRippleExpand 420ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Squash and stretch tactile button physics */
+.squash-press {
+  transition: transform 180ms cubic-bezier(0.34, 1.56, 0.64, 1),
+    background-color 140ms ease,
+    border-color 140ms ease,
+    color 140ms ease;
+}
+
+.squash-press:active {
+  transform: scaleX(1.035) scaleY(0.94);
+}
+
+/* Anticipation wind-up for directional icons */
+.anticipate-arrow {
+  transition: transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.group:hover .anticipate-arrow {
+  animation: anticipateForward 360ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes anticipateForward {
+  0% {
+    transform: translateX(0);
+  }
+  28% {
+    transform: translateX(-3px);
+  }
+  100% {
+    transform: translateX(4px);
+  }
+}
+
+/* Staggered intersection reveal */
+.stagger-item {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--stagger-idx, 0) * 55ms);
+}
+
+.stagger-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Exaggeration editorial stamp drop */
+@keyframes stampExaggerate {
+  0% {
+    opacity: 0;
+    transform: scale(1.36) rotate(-4deg);
+  }
+  58% {
+    opacity: 1;
+    transform: scale(0.94) rotate(1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.stamp-exaggerate {
+  animation: stampExaggerate 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Squash and stretch pin bounce on schematic map */
+@keyframes pinSquashBounce {
+  0% {
+    transform: translateY(-18px) scaleX(0.86) scaleY(1.18);
+  }
+  55% {
+    transform: translateY(0px) scaleX(1.16) scaleY(0.82);
+  }
+  80% {
+    transform: translateY(-4px) scaleX(0.95) scaleY(1.06);
+  }
+  100% {
+    transform: translateY(0) scaleX(1) scaleY(1);
+  }
+}
+
+.pin-squash-bounce {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: pinSquashBounce 460ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Solid-color skeleton bone pulse (strictly zero gradients) */
+@keyframes solidSkeletonPulse {
+  0%,
+  100% {
+    background-color: #e4edd9;
+  }
+  50% {
+    background-color: #d2e0c2;
+  }
+}
+
+.skeleton-solid {
+  animation: solidSkeletonPulse 1.1s steps(12, end) infinite;
+}
+
+/* Anti-change-blindness directional focus sweep */
+@keyframes changeSweep {
+  0% {
+    transform: scaleX(0);
+    opacity: 1;
+  }
+  70% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+
+.change-sweep-bar {
+  transform-origin: left center;
+  animation: changeSweep 950ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Horizontal scroll snap rail */
+.snap-rail {
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.snap-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.snap-card {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+/* Inquiry highlight against change blindness */
+.inquiry-card {
+  transition: border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.inquiry-card.is-highlighted {
+  border-color: var(--rh-cobalt);
+  box-shadow: 7px 7px 0 0 var(--rh-sprout);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--rh-cobalt);
+  outline-offset: 2px;
+}
+
+.form-input:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 1px var(--rh-cobalt);
+}

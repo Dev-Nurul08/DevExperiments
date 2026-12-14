@@ -1,0 +1,56 @@
+{
+  "id": 1329683,
+  "overture_id": "ffc55d00-0f3a-4e40-99f6-863af07ae8bf",
+  "hot_rank": 127944,
+  "tier": 2,
+  "hot_score": 75,
+  "signal": "no_website",
+  "reasons": "no website, top category for a website, map confidence 100%, email",
+  "name": "Rane Hospital Multispeciality",
+  "category": "hospital",
+  "address": "2",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "pincode": "400089",
+  "lat": 19.069721,
+  "lon": 72.903713,
+  "map_link": "https://www.google.com/maps/search/?api=1&query=19.069721,72.903713",
+  "mobile": "+919324730004",
+  "other_phones": [],
+  "whatsapp": [],
+  "emails": [
+    "sandiprane1@gmail.com"
+  ],
+  "socials": {
+    "facebook": "https://www.facebook.com/103609368851205"
+  },
+  "website": {
+    "listed": null,
+    "checked": null,
+    "status": null,
+    "note": null,
+    "reason": "no_website"
+  },
+  "map_confidence": 0.995,
+  "rating": null,
+  "review_count": null,
+  "hours": null,
+  "not_available": "Overture Maps has no ratings, reviews or opening hours; a Google Places API key would add them.",
+  "source": "Overture Maps Places 2026-10-21.0 + SiteBlitz website visits",
+  "facebook_status": "picture",
+  "site_check": "skipped",
+  "photos": [
+    {
+      "file": "01_facebook_profile.jpg",
+      "kind": "facebook_profile",
+      "source": "facebook page 103609368851205",
+      "url": "https://scontent.fstv5-1.fna.fbcdn.net/v/t39.30808-1/471273907_607915931755828_3154472629799572565_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=08baa4&_nc_ohc=BJ2Peit6BDIQ7kNvwEaTPwu&_nc_oc=Adqpp-ZVdbMdmI7v4ksebhQMH7H1V0pF95D2eQQoy-MfylsUyhfKDnIepGbLam511GRGn0nWW_7vTqFeviI2irJe&_nc_zt=24&_nc_ht=scontent.fstv5-1.fna&edm=AOf6bZoEAAAA&_nc_gid=SZEHoyesRZlsxY0irWK2Hw&oh=00_AQUvH7mKzzw81AbsL43niFZcjXa5L-LPuacPx5mJ3jM7SA&oe=6B182DD4",
+      "bytes": 30170,
+      "width": 720,
+      "height": 720
+    }
+  ],
+  "logo": "01_facebook_profile.jpg",
+  "finished": true,
+  "fetched_at": "2026-12-04T07:03:06+00:00"
+}
