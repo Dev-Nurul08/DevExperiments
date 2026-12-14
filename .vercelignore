@@ -1,0 +1,9 @@
+Rane-Hospital/*.mp4
+Rane-Hospital/SITE_BLITZ_RANE_HOSPITAL_DOSSIER.md
+Rane-Hospital/backend/data
+Rane-Hospital/backend/node_modules
+Rane-Hospital/frontend/node_modules
+Rane-Hospital/frontend/dist
+Rane-Hospital/node_modules
+node_modules
+.vercel
