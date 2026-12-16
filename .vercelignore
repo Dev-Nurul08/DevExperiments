@@ -7,3 +7,9 @@ Rane-Hospital/frontend/dist
 Rane-Hospital/node_modules
 node_modules
 .vercel
+ParthanaFarm/*.mp4
+ParthanaFarm/backend/data
+ParthanaFarm/backend/node_modules
+ParthanaFarm/frontend/node_modules
+ParthanaFarm/frontend/dist
+ParthanaFarm/node_modules

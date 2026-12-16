@@ -1,0 +1,247 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pf-canopy: #1d6333;
+  --pf-canopy-deep: #144925;
+  --pf-midnight: #10232e;
+  --pf-crimson: #9e2b25;
+  --pf-crimson-deep: #7a1e19;
+  --pf-ochre: #c78d20;
+  --pf-ochre-soft: #d9c797;
+  --pf-paper: #f9f7f1;
+  --pf-parchment: #eff3ea;
+  --pf-ivory: #fcfbf8;
+  --pf-hairline: #d4cfc2;
+  --pf-ink: #14221c;
+  --pf-ink-muted: #4a5a51;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  background-color: var(--pf-paper);
+  color: var(--pf-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 80;
+  background-color: var(--pf-midnight);
+  color: var(--pf-paper);
+  padding: 0.65rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 1px solid var(--pf-ochre-soft);
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+/* Blend clean logo seamlessly onto warm paper without white box artifacts */
+.logo-blend {
+  mix-blend-mode: multiply;
+}
+
+/* Solid editorial offset frame — zero blur, zero CSS gradients, zero neon */
+.editorial-frame {
+  box-shadow: 8px 8px 0 0 var(--pf-ochre-soft);
+}
+
+.editorial-frame-crimson {
+  box-shadow: 8px 8px 0 0 var(--pf-ochre);
+}
+
+@media (max-width: 640px) {
+  .editorial-frame,
+  .editorial-frame-crimson {
+    box-shadow: 5px 5px 0 0 var(--pf-ochre-soft);
+  }
+}
+
+/* Principle #5 (Origin Awareness) & #8 (Squash & Stretch) Tactile Controls */
+.tactile-btn {
+  position: relative;
+  overflow: hidden;
+  transform: translateZ(0);
+  transition:
+    transform 130ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 120ms ease,
+    border-color 120ms ease,
+    box-shadow 140ms ease;
+}
+
+.tactile-btn:active {
+  transform: scaleX(1.035) scaleY(0.945);
+}
+
+.tactile-btn.is-releasing {
+  animation: pf-squash-stretch-release 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes pf-squash-stretch-release {
+  0% {
+    transform: scaleX(1.035) scaleY(0.945);
+  }
+  42% {
+    transform: scaleX(0.98) scaleY(1.028);
+  }
+  100% {
+    transform: scaleX(1) scaleY(1);
+  }
+}
+
+/* Origin-aware solid ink ripple expanding from click/tap coordinates */
+.origin-ripple-dot {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0);
+  opacity: 0.24;
+  animation: pf-origin-ripple 480ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes pf-origin-ripple {
+  to {
+    transform: translate(-50%, -50%) scale(2.8);
+    opacity: 0;
+  }
+}
+
+/* Principle #3 (Exaggeration): Editorial stamp settle */
+@keyframes pf-stamp-exaggerate {
+  0% {
+    transform: scale(0.94);
+  }
+  45% {
+    transform: scale(1.045);
+  }
+  75% {
+    transform: scale(0.99);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-stamp-exaggerate {
+  animation: pf-stamp-exaggerate 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Principle #12 (Anticipation): Corner bracket nudge & hairline cue */
+.anticipation-card .corner-tl,
+.anticipation-card .corner-br {
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.anticipation-card:hover .corner-tl,
+.anticipation-card:focus-within .corner-tl {
+  transform: translate(3px, 3px);
+}
+
+.anticipation-card:hover .corner-br,
+.anticipation-card:focus-within .corner-br {
+  transform: translate(-3px, -3px);
+}
+
+/* Principle #13 (Skeleton Screens): Pure solid-color breath animation (zero CSS gradients) */
+@keyframes pf-skeleton-solid {
+  0%,
+  100% {
+    opacity: 0.48;
+  }
+  50% {
+    opacity: 0.88;
+  }
+}
+
+.skeleton-solid {
+  background-color: #e2dfd4;
+  animation: pf-skeleton-solid 1.25s ease-in-out infinite;
+}
+
+/* Principle #16 (Change Blindness): Inquiry highlight cue when updated remotely */
+.inquiry-card {
+  transition:
+    border-color 220ms ease,
+    box-shadow 220ms ease,
+    background-color 220ms ease;
+}
+
+.inquiry-card.is-highlighted {
+  border-color: var(--pf-crimson);
+  box-shadow: 7px 7px 0 0 var(--pf-ochre);
+}
+
+/* Principle #7 (Scroll Snap): Hide horizontal scrollbar cleanly while preserving snap physics */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Principle #14 (Fitts's Law) & Accessibility Focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--pf-canopy);
+  outline-offset: 2px;
+}
+
+.form-input:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 1.5px var(--pf-canopy);
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--pf-canopy);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.nav-link.is-active {
+  color: var(--pf-canopy);
+  font-weight: 600;
+}

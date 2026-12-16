@@ -1,0 +1,8 @@
+node_modules
+backend/node_modules
+backend/data/inquiries.json
+frontend/node_modules
+frontend/dist
+_video_tmp
+*.log
+*.mp4

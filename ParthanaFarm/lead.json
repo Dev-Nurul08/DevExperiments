@@ -1,0 +1,139 @@
+{
+  "id": 594545,
+  "overture_id": "ff5245fd-6426-4b79-a593-97423cc0125a",
+  "hot_rank": 148,
+  "tier": 1,
+  "hot_score": 91,
+  "signal": "domain_not_resolving",
+  "reasons": "own domain lapsed (no DNS), top category for a website, map confidence 100%, email",
+  "name": "prathana_farm",
+  "category": "hotel",
+  "address": "Prathana Farm",
+  "city": "Vadodara",
+  "state": "Gujarat",
+  "pincode": "",
+  "lat": 22.461037,
+  "lon": 73.18919,
+  "map_link": "https://www.google.com/maps/search/?api=1&query=22.461037,73.18919",
+  "mobile": "+919227005500",
+  "other_phones": [],
+  "whatsapp": [],
+  "emails": [
+    "prathanafarm@gmail.com"
+  ],
+  "socials": {
+    "facebook": "https://www.facebook.com//100669298438799"
+  },
+  "website": {
+    "listed": "https://prathanafarm.com/",
+    "checked": "https://prathanafarm.com",
+    "status": "dead",
+    "note": "Domain has no DNS record",
+    "reason": "domain_not_resolving"
+  },
+  "map_confidence": 0.995,
+  "rating": null,
+  "review_count": null,
+  "hours": null,
+  "not_available": "Overture Maps has no ratings, reviews or opening hours; a Google Places API key would add them.",
+  "source": "Overture Maps Places 2026-10-21.0 + SiteBlitz website visits",
+  "facebook_status": "picture",
+  "site_check": "skipped",
+  "archive_snapshot": {
+    "url": "https://web.archive.org/web/20240128120317/http://prathanafarm.com/",
+    "date": "2024-01-28"
+  },
+  "description": {
+    "text": "Just another WordPress site",
+    "source": "https://web.archive.org/web/20240128120317/http://prathanafarm.com/",
+    "from": "archived site"
+  },
+  "site_title": "Prathana Farm – Best Farm in Vadodara",
+  "headings": {
+    "items": [
+      "Welcome To The Prathana Farm",
+      "WE KNOW HOW TO DO EVENTS",
+      "OUR SERVICES",
+      "TEAM INTEGRITY",
+      "PERSONAL INTEGRITY"
+    ],
+    "source": "https://web.archive.org/web/20240128120317/http://prathanafarm.com/"
+  },
+  "archive_check": "snapshot",
+  "photos": [
+    {
+      "file": "01_facebook_profile.jpg",
+      "kind": "facebook_profile",
+      "source": "facebook page 100669298438799",
+      "url": "https://scontent.fstv5-1.fna.fbcdn.net/v/t39.30808-1/430330358_726289579681125_5165764724579682876_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=08baa4&_nc_ohc=GskNHFDkKpIQ7kNvwHFcUx4&_nc_oc=Adpq_Ve99XGzAJqMwtzMM5Zdn-SHlUd1zSqsw46QIl5-BBExB9KpaBOb5ONDoyE3bX__XDkxYgXvNY6Q9ZMJXoym&_nc_zt=24&_nc_ht=scontent.fstv5-1.fna&edm=AOf6bZoEAAAA&_nc_gid=e0k0AF6kaHZ-LpvQ6lHalA&oh=00_AQUlwPE19mlHWbjzvAQqMXFjfy2ZzYftM3_JYS3_ta6GBw&oe=6B1858E6",
+      "bytes": 39902,
+      "width": 720,
+      "height": 720
+    },
+    {
+      "file": "02_logo.jpg",
+      "kind": "logo",
+      "source": "https://web.archive.org/web/20240128120317/http://prathanafarm.com/",
+      "url": "https://web.archive.org/web/20240128120317im_/http://prathanafarm.com/wp-content/uploads/2020/11/IMG_20200918_183122-1.jpg",
+      "bytes": 123783,
+      "width": 1049,
+      "height": 444
+    },
+    {
+      "file": "03_archived_image.jpg",
+      "kind": "archived_image",
+      "source": "https://web.archive.org/web/20240128120317/http://prathanafarm.com/",
+      "url": "https://web.archive.org/web/20240128120317im_/http://prathanafarm.com/wp-content/uploads/2020/10/birthday-party-organisers-in-vadodara.jpg",
+      "bytes": 185784,
+      "width": 1000,
+      "height": 667
+    },
+    {
+      "file": "04_archived_image.jpg",
+      "kind": "archived_image",
+      "source": "https://web.archive.org/web/20240128120317/http://prathanafarm.com/",
+      "url": "https://web.archive.org/web/20240128120317im_/http://prathanafarm.com/wp-content/uploads/2020/10/weddinganniversary.jpg",
+      "bytes": 201267,
+      "width": 500,
+      "height": 334
+    },
+    {
+      "file": "05_archived_image.jpg",
+      "kind": "archived_image",
+      "source": "https://web.archive.org/web/20240128120317/http://prathanafarm.com/",
+      "url": "https://web.archive.org/web/20240128120317im_/http://prathanafarm.com/wp-content/uploads/2020/10/home_event_slider_2_bgd-1024x538-1.jpg",
+      "bytes": 80526,
+      "width": 500,
+      "height": 334
+    }
+  ],
+  "logo": "01_facebook_profile.jpg",
+  "finished": true,
+  "fetched_at": "2026-12-04T08:33:09+00:00",
+  "details": {
+    "about": "Prathana Farm is a Luxury Nature Farmhouse In Vadodara. Prathana farmhouse sprawling across 1 lakh sq.Feet of lush greenery, our farmhouse in Vadodara encompasses 7 opulent rooms and 2 dining outlets.",
+    "services": [
+      "Garden Area",
+      "Parking Area",
+      "Party Plot",
+      "Birthday Party",
+      "Engagement Events"
+    ],
+    "phone_numbers": [
+      "+91-9726101501"
+    ],
+    "emails": [
+      "prathanafarm@gmail.com"
+    ],
+    "address": "Vadodara",
+    "dropped": [
+      "services: Rooms (AC & Non-AC rooms with all amenities)",
+      "services: Wedding Anniversary",
+      "services: Corporate Events"
+    ],
+    "source": "https://web.archive.org/web/20240128120317/http://prathanafarm.com/",
+    "page_file": "old_site.html",
+    "extracted_by": "ScrapeGraphAI + local Qwen; every value checked against the page text",
+    "checked_at": "2026-12-08T07:51:41+00:00"
+  }
+}
