@@ -1,0 +1,114 @@
+{
+  "id": 169136,
+  "overture_id": "ffc32feb-8ffc-4c2c-a9fd-abdd84b5c9fd",
+  "hot_rank": 2413,
+  "tier": 1,
+  "hot_score": 90,
+  "signal": "domain_not_resolving",
+  "reasons": "own domain lapsed (no DNS), top category for a website, map confidence 95%, email",
+  "name": "Shivaay International School",
+  "category": "elementary_school",
+  "address": "Saifganj - Mahthawa Rd. Shankarpur (Near Shankarpur Petrol Pump) \\nPO- Parwaha, PS- Forbesganj,  Distt. - Araria(Bihar)",
+  "city": "Forbesganj",
+  "state": "Bihar",
+  "pincode": "854318",
+  "lat": 26.30402,
+  "lon": 87.264523,
+  "map_link": "https://www.google.com/maps/search/?api=1&query=26.30402,87.264523",
+  "mobile": "+917042546981",
+  "other_phones": [],
+  "whatsapp": [],
+  "emails": [
+    "shivaayinternationalschool@gmail.com"
+  ],
+  "socials": {
+    "facebook": "https://www.facebook.com/328034617841413"
+  },
+  "website": {
+    "listed": "http://www.shivaayinternationalschool.com/",
+    "checked": "http://www.shivaayinternationalschool.com",
+    "status": "dead",
+    "note": "Domain has no DNS record",
+    "reason": "domain_not_resolving"
+  },
+  "map_confidence": 0.952,
+  "rating": null,
+  "review_count": null,
+  "hours": null,
+  "not_available": "Overture Maps has no ratings, reviews or opening hours; a Google Places API key would add them.",
+  "source": "Overture Maps Places 2026-10-21.0 + SiteBlitz website visits",
+  "facebook_status": "picture",
+  "site_check": "skipped",
+  "photos": [
+    {
+      "file": "01_facebook_profile.jpg",
+      "kind": "facebook_profile",
+      "source": "facebook page 328034617841413",
+      "url": "https://scontent.fstv5-1.fna.fbcdn.net/v/t39.30808-1/905938230_1552419450239342_6380717263288411252_n.avif?stp=dst-jpg_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=08baa4&_nc_ohc=zpr6R6iRedEQ7kNvwE7h1z8&_nc_oc=AdpeGhMDnt3bPoxpjKL38eIgxL-qGyebqllV0Tcbe8ojQyIROVuFydcYfpJ6Tbc4mL4ciQJYX10pYzl-BlYnLld1&_nc_zt=24&_nc_ht=scontent.fstv5-1.fna&edm=AOf6bZoEAAAA&_nc_gid=ahup_dWLUtu5Z1psKCPG7A&oh=00_AQX1t2eHNzNWyxz2GvpnGTzePET3clChF_q-Pv9uSCG4mA&oe=6B185CDA",
+      "bytes": 62639,
+      "width": 670,
+      "height": 670
+    }
+  ],
+  "logo": "01_facebook_profile.jpg",
+  "finished": true,
+  "fetched_at": "2026-12-04T08:21:40+00:00",
+  "archive_snapshot": {
+    "url": "https://web.archive.org/web/20240518205944/https://www.shivaayinternationalschool.com/",
+    "date": "2024-05-18"
+  },
+  "site_title": "SHIVAAY INTERNATIONAL SCHOOL SHANKARPUR | SHIVAAY INTERNATIONAL SCHOOL SHANKARPUR BEST CBSE SCHOOL | BEST CBSE SCHOOL IN ARARIA | CBSE SCHOOL IN ARARIA | CBSE SCHOOL NEAR SHANKARPUR PETROL PUMP",
+  "headings": {
+    "items": [
+      "Shivaay International School Shankarpur",
+      "Welcome To Shivaay International School",
+      "Learn With Fun",
+      "Active Learning",
+      "Fulfill With Love",
+      "Funny and Happy",
+      "Expert Teachers",
+      "Director's/Principal's Message",
+      "Our Courses",
+      "Math Classes",
+      "Drawing Classes",
+      "Learning Classes",
+      "Multimedia Classes",
+      "We Are The Best Choice For Your Child",
+      "Watch Our Video"
+    ],
+    "source": "https://web.archive.org/web/20240518205944/https://www.shivaayinternationalschool.com/"
+  },
+  "archive_check": "snapshot",
+  "archive_fetched_at": "2026-12-09T02:20:03+00:00",
+  "details": {
+    "about": "The School provides facilities of International standard at a much lower cost in comparison to equivalent school. Our mission is to prepare students to live, work and excel in global society and we are constantly striving to accomplish this goal.",
+    "services": [
+      "Math Classes",
+      "Drawing Classes",
+      "Learning Classes",
+      "Multimedia Classes",
+      "Yoga / Martial Art"
+    ],
+    "people": [
+      "Sanjeev Kumar Sah (Teacher (Post Graduate))",
+      "DevJyoti Ray (Teacher (BLIS, ADCA))",
+      "Kishan Kumar Ranu (Teacher (B.Tech (ME), B.Ed.(TGT)))",
+      "Sanjeev Kr. Gupta (Director)",
+      "Subrata Mitra (Principal)"
+    ],
+    "phone_numbers": [
+      "+91-70425 46981"
+    ],
+    "emails": [
+      "shivaayinternationalschool@gmail.com"
+    ],
+    "address": "SAIFGANJ, MAHTHAWA RD.SHANKARPUR, PARWAHA, FORBESGANJ, BIHAR, 854318 | NEAR: SHANKARPUR PETROL PUMP",
+    "dropped": [
+      "timings: {\"Monday\": \"08:00 - 02:00\", \"Tuesday\": \"08:00 - 02:00\", \"Wednesday\": \"08:00 - 02:00\", \"Thursday\": \"08:00 - 02:00\", \"Frid"
+    ],
+    "source": "https://web.archive.org/web/20240518205944/https://www.shivaayinternationalschool.com/",
+    "page_file": "old_site.html",
+    "extracted_by": "ScrapeGraphAI + local Qwen; every value checked against the page text",
+    "checked_at": "2026-12-09T02:52:48+00:00"
+  }
+}

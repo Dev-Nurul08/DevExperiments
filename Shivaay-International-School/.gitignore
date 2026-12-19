@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-server/
+.vercel/
+data/
+*.mp4
+*.log
+.DS_Store
