@@ -1,0 +1,39 @@
+{
+  "name": "smartkidz-preschool-moshi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production website and inquiry API for Smartkidz Preschool, Borhadewadi, Moshi (Pimpri-Chinchwad)",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c blue,yellow \"tsx watch server/index.ts\" \"vite\"",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:client": "vite",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.server.json --noEmit",
+    "build:client": "vite build",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build": "npm run typecheck && npm run build:client && npm run build:server",
+    "vercel-build": "npm run build",
+    "start": "node dist-server/index.js",
+    "test:api": "tsx server/test-api.ts"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.5",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.2",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

@@ -1,0 +1,8 @@
+/node_modules
+/.vercel
+/.git
+/dist
+/dist-server
+/deliverables
+/data
+*.mp4

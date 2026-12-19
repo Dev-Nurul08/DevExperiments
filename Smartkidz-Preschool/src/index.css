@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #fdfbf7;
+  --bg-surface: #f5efe4;
+  --bg-card: #fffdf9;
+  --brand-primary: #0d5ba6;
+  --brand-deep: #083463;
+  --sun-accent: #f29f05;
+  --border-tone: #ddd2c0;
+  --ink-primary: #1a1a1a;
+  --ink-muted: #544e46;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+}
+
+.logo-multiply {
+  mix-blend-mode: multiply;
+}
+
+.font-editorial {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-technical {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Tactile focus visibility for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}
+
+/* Subtle highlight pulse when configurator pre-fills the enquiry form */
+@keyframes formHighlightBorder {
+  0% {
+    box-shadow: 0 0 0 3px #f29f05;
+  }
+  100% {
+    box-shadow: 4px 4px 0px #083463;
+  }
+}
+
+.enquiry-highlight-flash {
+  animation: formHighlightBorder 1.1s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

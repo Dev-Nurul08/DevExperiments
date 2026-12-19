@@ -1,0 +1,58 @@
+{
+  "id": 1434648,
+  "overture_id": "ffa5e13c-b2b1-43a7-8320-b43614e00df7",
+  "hot_rank": 1338,
+  "tier": 1,
+  "hot_score": 90,
+  "signal": "domain_not_resolving",
+  "reasons": "own domain lapsed (no DNS), top category for a website, map confidence 97%, email",
+  "name": "Smartkidz Preschool , Borhadewadi, Moshi",
+  "category": "day_care_preschool",
+  "address": "111/9 Moshi Road",
+  "city": "Pimpri-Chinchwad",
+  "state": "Maharashtra",
+  "pincode": "412105",
+  "lat": 18.668434,
+  "lon": 73.833515,
+  "map_link": "https://www.google.com/maps/search/?api=1&query=18.668434,73.833515",
+  "mobile": "+917385309930",
+  "other_phones": [],
+  "whatsapp": [],
+  "emails": [
+    "esmartkidzpune@gmail.com"
+  ],
+  "socials": {
+    "facebook": "https://www.facebook.com/104838935639766"
+  },
+  "website": {
+    "listed": "http://www.smartkidzpune.com/",
+    "checked": "http://www.smartkidzpune.com",
+    "status": "dead",
+    "note": "Domain has no DNS record",
+    "reason": "domain_not_resolving"
+  },
+  "map_confidence": 0.971,
+  "rating": null,
+  "review_count": null,
+  "hours": null,
+  "not_available": "Overture Maps has no ratings, reviews or opening hours; a Google Places API key would add them.",
+  "source": "Overture Maps Places 2026-10-21.0 + SiteBlitz website visits",
+  "facebook_status": "picture",
+  "site_check": "skipped",
+  "photos": [
+    {
+      "file": "01_facebook_profile.jpg",
+      "kind": "facebook_profile",
+      "source": "facebook page 104838935639766",
+      "url": "https://scontent.fstv5-1.fna.fbcdn.net/v/t39.30808-1/294338645_104845118972481_6392873062232758041_n.jpg?stp=c300.0.1448.1448a_dst-jpg_s720x720_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=08baa4&_nc_ohc=uoIfEmGIpooQ7kNvwG-lbAn&_nc_oc=AdpT8gzPDyFMfBohwigq29Utozrakwdyyi9MyFgB4UQsMAwM3dy9Fe3U1lRew890ZuaR_V5U-ISeXY3x0xrsuB6B&_nc_zt=24&_nc_ht=scontent.fstv5-1.fna&edm=AOf6bZoEAAAA&_nc_gid=9pqYQoBR6oxl03dj3FFx0w&oh=00_AQUAf4vNEfgJv2ezwJFiNMbBX2_xJKwgFFvs8MFs7HhwjQ&oe=6B1832F9",
+      "bytes": 46712,
+      "width": 720,
+      "height": 720
+    }
+  ],
+  "logo": "01_facebook_profile.jpg",
+  "finished": true,
+  "fetched_at": "2026-12-04T07:56:27+00:00",
+  "archive_check": "not_archived",
+  "archive_fetched_at": "2026-12-08T14:43:06+00:00"
+}

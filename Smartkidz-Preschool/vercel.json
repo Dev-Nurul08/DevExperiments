@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run vercel-build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/[...slug].mjs": {
+      "includeFiles": "lead.json"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/media/:file*",
+      "destination": "/assets/:file*"
+    },
+    {
+      "source": "/((?!api/|assets/|media/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
