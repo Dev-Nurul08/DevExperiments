@@ -44,3 +44,10 @@ Zero gradients, zero neon, zero glassmorphism:
 - **Voice & Mix:** Conversational Hinglish (`hi-IN-SwaraNeural`, compressed internal pauses `>0.20s`), continuous overlapping Dmaj9–Bm7–Gmaj7–A6 acoustic chords with `-8.4 dB` speech ducking, synced UI tap/keystroke SFX, and soft reveal chimes
 - **Visual Flow:** Live Mobile walkthrough first (Hero, Official Crest Lightbox, Academics & Program Configurator) → smooth 60fps morph to Desktop (Location Copy/GPS, Direction Card modal, multi-step Pre-filled Inquiry Form typing, `SIS-2026-856094` receipt & status verification) → Multi-Device Site Blitz closing showcase displaying `https://www.shivaayinternationalschool.com`
 
+## 5. Deployment Dossier (Step 7)
+- **GitHub Monorepo Folder:** https://github.com/Dev-Nurul08/DevExperiments/tree/main/Shivaay-International-School
+- **Live Vercel Production URL:** https://shivaay-international-school.vercel.app
+- **Vercel Project & Scope:** `nurul-shaikhs-projects/shivaay-international-school` (`prj_99u5aWhN2TkWWKfdYBJ6pSwr8lVW`)
+- **Serverless Configuration:** [vercel.json](file:///e:/Nurul/Shivay_School/vercel.json) + [api/[...slug].mjs](file:///e:/Nurul/Shivay_School/api/[...slug].mjs) (using `preloadedLead` and `/tmp/shivaay-international-school-inquiries.json`)
+
+
