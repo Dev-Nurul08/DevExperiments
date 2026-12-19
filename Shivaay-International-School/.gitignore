@@ -2,7 +2,9 @@ node_modules/
 dist/
 dist-server/
 .vercel/
-data/
+/data/
 *.mp4
 *.log
 .DS_Store
+
+.vercel
