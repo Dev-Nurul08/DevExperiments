@@ -1,0 +1,294 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --rh-plum: #6d286b;
+  --rh-plum-dark: #4f1b4e;
+  --rh-indigo: #221f4b;
+  --rh-amber: #e5a94c;
+  --rh-coral: #c8434a;
+  --rh-teal: #1e6f5c;
+  --rh-cobalt: #2d4c96;
+  --rh-paper: #fcf9f5;
+  --rh-blush: #f4eef4;
+  --rh-border: #dcd0dc;
+  --rh-ink: #1b1626;
+  --rh-muted: #584e65;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  background-color: var(--rh-paper);
+  color: var(--rh-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  z-index: 60;
+  background-color: var(--rh-indigo);
+  color: var(--rh-paper);
+  padding: 0.65rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 1px solid var(--rh-amber);
+}
+
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+/* Blend clean white ground of 01_facebook_profile.jpg seamlessly onto warm ivory paper */
+.logo-blend {
+  mix-blend-mode: multiply;
+}
+
+/* Crisp tactile offset frame (solid architectural shadow, zero blur, zero gradient) */
+.editorial-frame {
+  box-shadow: 8px 8px 0 0 var(--rh-amber);
+  transition: box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1), transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-frame:hover {
+  box-shadow: 11px 11px 0 0 var(--rh-amber);
+}
+
+@media (max-width: 640px) {
+  .editorial-frame {
+    box-shadow: 5px 5px 0 0 var(--rh-amber);
+  }
+  .editorial-frame:hover {
+    box-shadow: 7px 7px 0 0 var(--rh-amber);
+  }
+}
+
+/* Von Restorff focal card shadow */
+.focal-frame {
+  box-shadow: 8px 8px 0 0 var(--rh-amber);
+}
+
+@media (max-width: 640px) {
+  .focal-frame {
+    box-shadow: 5px 5px 0 0 var(--rh-amber);
+  }
+}
+
+/* Squash and stretch tactile compression */
+.squash-press {
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform-origin: center center;
+}
+
+.squash-press:active {
+  transform: scaleX(1.03) scaleY(0.95);
+}
+
+/* Anticipation nudge on primary CTA arrows */
+.anticipate-group:hover .anticipate-arrow {
+  animation: arrow-anticipate 340ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes arrow-anticipate {
+  0% {
+    transform: translateX(0);
+  }
+  30% {
+    transform: translateX(-3px);
+  }
+  100% {
+    transform: translateX(4px);
+  }
+}
+
+/* Staggered card reveal */
+.stagger-item {
+  opacity: 0;
+  transform: translateY(14px);
+  transition:
+    opacity 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--stagger-idx, 0) * 55ms);
+}
+
+.stagger-container.is-visible .stagger-item {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stamp exaggeration settle on Inquiry Receipt & Sync */
+@keyframes stamp-drop {
+  0% {
+    opacity: 0;
+    transform: scale(1.32) rotate(-3deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(0.95) rotate(0.5deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.stamp-exaggerate {
+  animation: stamp-drop 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Pin squash-bounce for Local Guide schematic */
+@keyframes pin-bounce {
+  0% {
+    transform: translateY(-14px) scaleY(1.08);
+  }
+  55% {
+    transform: translateY(2px) scaleX(1.12) scaleY(0.86);
+  }
+  80% {
+    transform: translateY(-3px) scaleX(0.98) scaleY(1.02);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+.pin-squash-bounce {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: pin-bounce 620ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+}
+
+/* Solid-color pulse skeleton (zero gradients) */
+@keyframes solid-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.52;
+  }
+}
+
+.skeleton-solid {
+  animation: solid-pulse 1.3s ease-in-out infinite;
+}
+
+/* Origin ripple animation */
+@keyframes origin-ripple {
+  0% {
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 0;
+  }
+}
+
+.origin-ripple-dot {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  animation: origin-ripple 440ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Change-blindness sweep border highlight */
+@keyframes sync-sweep {
+  0% {
+    transform: scaleX(0);
+    transform-origin: left center;
+  }
+  100% {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+}
+
+.change-sweep-bar {
+  animation: sync-sweep 420ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--rh-plum);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 180ms ease;
+}
+
+.nav-link:hover::after,
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+.nav-link.is-active {
+  color: var(--rh-plum);
+  font-weight: 600;
+}
+
+.inquiry-card {
+  transition: border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.inquiry-card.is-highlighted {
+  border-color: var(--rh-teal);
+  box-shadow: 7px 7px 0 0 var(--rh-amber);
+}
+
+/* Horizontal scroll snap rail */
+.snap-rail {
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.snap-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.snap-card {
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--rh-plum);
+  outline-offset: 2px;
+}
+
+.form-input:focus-visible {
+  outline: none;
+  box-shadow: inset 0 0 0 1px var(--rh-plum);
+}

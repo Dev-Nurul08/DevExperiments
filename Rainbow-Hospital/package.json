@@ -1,0 +1,22 @@
+{
+  "name": "rainbow-hospital-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rainbow Hospital, Samratnagar, Nanded — React + TypeScript + Tailwind CSS frontend with Express backend API",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n API,WEB -c magenta,cyan \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix frontend run build",
+    "vercel-build": "npm --prefix frontend install && npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test && npm --prefix frontend run typecheck"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

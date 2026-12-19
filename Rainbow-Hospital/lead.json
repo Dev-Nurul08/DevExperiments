@@ -1,0 +1,58 @@
+{
+  "id": 1381730,
+  "overture_id": "ffdd1201-5ebf-489e-8fd7-7e2127574e30",
+  "hot_rank": 2340,
+  "tier": 1,
+  "hot_score": 90,
+  "signal": "domain_not_resolving",
+  "reasons": "own domain lapsed (no DNS), top category for a website, map confidence 95%, email",
+  "name": "Rainbow Hospital",
+  "category": "hospital",
+  "address": "Anna Bhau Sathe Chowk ,Samratnagar",
+  "city": "Nanded",
+  "state": "Maharashtra",
+  "pincode": "431602",
+  "lat": 19.162406,
+  "lon": 77.318367,
+  "map_link": "https://www.google.com/maps/search/?api=1&query=19.162406,77.318367",
+  "mobile": "+917387789060",
+  "other_phones": [],
+  "whatsapp": [],
+  "emails": [
+    "rainbowhospitalnanded@gmail.com"
+  ],
+  "socials": {
+    "facebook": "https://www.facebook.com/112778814735146"
+  },
+  "website": {
+    "listed": "https://www.rainbowhospitalnanded.in/",
+    "checked": "https://www.rainbowhospitalnanded.in",
+    "status": "dead",
+    "note": "Domain has no DNS record",
+    "reason": "domain_not_resolving"
+  },
+  "map_confidence": 0.954,
+  "rating": null,
+  "review_count": null,
+  "hours": null,
+  "not_available": "Overture Maps has no ratings, reviews or opening hours; a Google Places API key would add them.",
+  "source": "Overture Maps Places 2026-10-21.0 + SiteBlitz website visits",
+  "facebook_status": "picture",
+  "site_check": "skipped",
+  "photos": [
+    {
+      "file": "01_facebook_profile.jpg",
+      "kind": "facebook_profile",
+      "source": "facebook page 112778814735146",
+      "url": "https://scontent.fstv5-1.fna.fbcdn.net/v/t39.30808-1/278432821_112782741401420_3435405395638430792_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=08baa4&_nc_ohc=uINiKIi1wS8Q7kNvwEBLa9D&_nc_oc=Adr773a3THrnuOVWHls7FO2tGxAuVaLFYNZoenLOg8JgEOQRgRK63ibkf9Vd3hE87BXEio4IMwDA25AajsMpq7q4&_nc_zt=24&_nc_ht=scontent.fstv5-1.fna&edm=AOf6bZoEAAAA&_nc_gid=r0Zm5wfKBSEFf6eatlPn1g&oh=00_AQUHAtxs63BwcVxsmDqXQh4mcwIDENFa5sKR6-KMAW4CmQ&oe=6B1840C0",
+      "bytes": 60962,
+      "width": 540,
+      "height": 539
+    }
+  ],
+  "logo": "01_facebook_profile.jpg",
+  "finished": true,
+  "fetched_at": "2026-12-04T08:19:54+00:00",
+  "archive_check": "not_archived",
+  "archive_fetched_at": "2026-12-09T01:50:58+00:00"
+}
